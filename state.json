@@ -478,6 +478,27 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 25,
+      "day": "2026-11-29",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "20:30",
+      "at": "2026-11-29T20:34+02:00",
+      "media_id": "18343826575272664",
+      "story_id": "18118830056146378",
+      "cta": 1,
+      "hook": 1,
+      "music": "r26_prelude_op_28_no_21",
+      "secs": 33.17,
+      "dedication": null,
+      "extras": [
+        [
+          "invite_story",
+          "18407425984206096"
+        ]
+      ]
     }
   ]
 }

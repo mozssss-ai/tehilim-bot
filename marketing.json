@@ -3,15 +3,15 @@
   "0": {
    "n": 3,
    "n_ready": 3,
-   "reach": 405,
+   "reach": 411,
    "joins": 0,
    "shares": 1,
    "join_rate": 0.0,
-   "score": 0.0025,
+   "score": 0.0024,
    "text": "רוצים לקבל את הפרק כל יום בוואטסאפ?\nכתבו \"תהילים\" בתגובה ונשלח לכם קישור בפרטי 💬"
   },
   "1": {
-   "n": 2,
+   "n": 3,
    "n_ready": 2,
    "reach": 145,
    "joins": 0,
@@ -23,17 +23,17 @@
   "2": {
    "n": 3,
    "n_ready": 3,
-   "reach": 394,
+   "reach": 397,
    "joins": 0,
    "shares": 15,
    "join_rate": 0.0,
-   "score": 0.0381,
+   "score": 0.0378,
    "text": "מאות אנשים כבר אומרים איתנו פרק בכל יום בוואטסאפ 🙏\nרוצים להצטרף? כתבו \"תהילים\" בתגובה"
   },
   "3": {
    "n": 3,
    "n_ready": 3,
-   "reach": 268,
+   "reach": 273,
    "joins": 0,
    "shares": 0,
    "join_rate": 0.0,
@@ -68,7 +68,7 @@
    "level": "info",
    "title": "צמיחה בעוקבים",
    "text": "מעקב שבועי אחרי מספר העוקבים.",
-   "evidence": "לפני שבוע 674 → היום 677 (+3)"
+   "evidence": "לפני שבוע 674 → היום 678 (+4)"
   },
   {
    "id": "idea-collab",
@@ -82,7 +82,7 @@
   {
    "title": "השעה הכי טובה להעלאה – ימי חול",
    "status": "validated",
-   "text": "בימי חול השעה 13:30 מביאה בממוצע 143 חשיפות – 28% יותר משאר השעות. הבוט מעלה בה."
+   "text": "בימי חול השעה 13:30 מביאה בממוצע 142 חשיפות – 29% יותר משאר השעות. הבוט מעלה בה."
   },
   {
    "title": "השעה הכי טובה להעלאה – ערב שבת/חג",
@@ -115,7 +115,7 @@
    "kind": "erev",
    "slot": "12:00",
    "n": 1,
-   "avg_reach": 73
+   "avg_reach": 77
   },
   {
    "kind": "erev",
@@ -127,50 +127,50 @@
    "kind": "weekday",
    "slot": "13:30",
    "n": 3,
-   "avg_reach": 143
+   "avg_reach": 142
   },
   {
    "kind": "weekday",
    "slot": "20:30",
    "n": 3,
-   "avg_reach": 112
+   "avg_reach": 110
   }
  ],
  "music_rows": [
   {
    "track": "r19_klaviersonate_nr_1_op_2_1_ii_adagio",
    "n": 1,
-   "avg_reach": 153
+   "avg_reach": 150
   },
   {
    "track": "r21_klaviersonate_nr_17_d_moll_op_31_2_der_s",
    "n": 1,
-   "avg_reach": 146
+   "avg_reach": 144
   },
   {
    "track": "r22_klaviersonate_nr_3_op_2_3_c_dur_ii_adagi",
    "n": 1,
-   "avg_reach": 141
+   "avg_reach": 138
   },
   {
    "track": "r23_mendelssohn_venetianisches_gondellied_op",
    "n": 1,
-   "avg_reach": 130
+   "avg_reach": 131
   },
   {
    "track": "r16_handel_suite_vol_1_no_2_in_f_major_hwv_4",
    "n": 1,
-   "avg_reach": 129
+   "avg_reach": 130
   },
   {
    "track": "r24_nocturne_op_32_no_1_in_b_major",
    "n": 1,
-   "avg_reach": 73
+   "avg_reach": 77
   },
   {
    "track": "r20_klaviersonate_nr_16_g_dur_op_31_1_ii_ada",
    "n": 1,
-   "avg_reach": 65
+   "avg_reach": 63
   },
   {
    "track": "r17_johannes_brahms_klavierstucke_op_118_ii_",
@@ -179,6 +179,39 @@
   }
  ],
  "reels": [
+  {
+   "chapter": 25,
+   "day": "2026-11-29",
+   "kind": "cycle",
+   "day_kind": "weekday",
+   "slot": "20:30",
+   "at": "2026-11-29T20:34+02:00",
+   "media_id": "18343826575272664",
+   "story_id": "18118830056146378",
+   "cta": 1,
+   "hook": 1,
+   "music": "r26_prelude_op_28_no_21",
+   "secs": 33.17,
+   "dedication": null,
+   "extras": [
+    [
+     "invite_story",
+     "18407425984206096"
+    ]
+   ],
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "permalink": "https://www.instagram.com/reel/DgVfPw1KZz9/",
+   "follows": null,
+   "profile_visits": null,
+   "joins": 0
+  },
   {
    "chapter": 24,
    "day": "2026-11-28",
@@ -194,19 +227,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 141,
-   "views": 176,
+   "reach": 145,
+   "views": 184,
    "likes": 19,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 21,
-   "ig_reels_avg_watch_time": 8009,
+   "ig_reels_avg_watch_time": 7879,
    "permalink": "https://www.instagram.com/reel/DgSunyyTZmv/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 147
+   "adj": 150
   },
   {
    "chapter": 23,
@@ -228,19 +261,19 @@
      "18124055813014067"
     ]
    ],
-   "reach": 72,
-   "views": 103,
+   "reach": 76,
+   "views": 108,
    "likes": 9,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 3378,
+   "ig_reels_avg_watch_time": 3424,
    "permalink": "https://www.instagram.com/reel/DgPleVpA0l8/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 73
+   "adj": 77
   },
   {
    "chapter": 22,
@@ -257,19 +290,19 @@
    "secs": 53.480000000000004,
    "dedication": null,
    "extras": [],
-   "reach": 121,
-   "views": 147,
+   "reach": 124,
+   "views": 150,
    "likes": 10,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 10,
-   "ig_reels_avg_watch_time": 13697,
+   "total_interactions": 11,
+   "ig_reels_avg_watch_time": 13436,
    "permalink": "https://www.instagram.com/reel/DgNA5lnPmqq/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 130
+   "adj": 131
   },
   {
    "chapter": 21,
@@ -303,7 +336,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 141
+   "adj": 138
   },
   {
    "chapter": 20,
@@ -320,19 +353,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 135,
-   "views": 181,
+   "reach": 136,
+   "views": 184,
    "likes": 7,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 8192,
+   "ig_reels_avg_watch_time": 8157,
    "permalink": "https://www.instagram.com/reel/DgH3JaiCJtD/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 146
+   "adj": 144
   },
   {
    "chapter": 19,
@@ -361,7 +394,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 65
+   "adj": 63
   },
   {
    "chapter": 18,
@@ -395,7 +428,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 153
+   "adj": 150
   },
   {
    "chapter": 17,
@@ -475,19 +508,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 129,
-   "views": 160,
+   "reach": 130,
+   "views": 162,
    "likes": 12,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 6983,
+   "ig_reels_avg_watch_time": 6970,
    "permalink": "https://www.instagram.com/reel/Df7v2sQGa3Y/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 129
+   "adj": 130
   },
   {
    "chapter": 14,
@@ -504,19 +537,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 136,
-   "views": 179,
+   "reach": 137,
+   "views": 181,
    "likes": 15,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 15,
-   "ig_reels_avg_watch_time": 6626,
+   "ig_reels_avg_watch_time": 6598,
    "permalink": "https://www.instagram.com/reel/Df6w-oEgCmJ/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 136
+   "adj": 137
   },
   {
    "chapter": 13,
@@ -533,19 +566,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 142,
-   "views": 173,
+   "reach": 143,
+   "views": 174,
    "likes": 16,
    "comments": 1,
    "saved": 1,
    "shares": 32,
    "total_interactions": 51,
-   "ig_reels_avg_watch_time": 5449,
+   "ig_reels_avg_watch_time": 5499,
    "permalink": "https://www.instagram.com/reel/Df5RhPhCsgW/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 142
+   "adj": 143
   },
   {
    "chapter": 12,
@@ -590,19 +623,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 59,
-   "views": 90,
+   "reach": 60,
+   "views": 91,
    "likes": 5,
    "comments": 0,
    "saved": 0,
    "shares": 14,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 5976,
+   "ig_reels_avg_watch_time": 5989,
    "permalink": "https://www.instagram.com/reel/Df21iSaAduR/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 59
+   "adj": 60
   },
   {
    "chapter": 10,
@@ -618,19 +651,19 @@
    "secs": 35.79,
    "dedication": null,
    "extras": [],
-   "reach": 34,
-   "views": 64,
+   "reach": 35,
+   "views": 65,
    "likes": 5,
    "comments": 0,
    "saved": 0,
    "shares": 12,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 6343,
+   "ig_reels_avg_watch_time": 6194,
    "permalink": "https://www.instagram.com/reel/Df13GYFio0i/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 34
+   "adj": 35
   },
   {
    "chapter": 9,
@@ -674,19 +707,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 95,
-   "views": 110,
+   "reach": 96,
+   "views": 112,
    "likes": 4,
    "comments": 0,
    "saved": 0,
    "shares": 12,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 3992,
+   "ig_reels_avg_watch_time": 3981,
    "permalink": "https://www.instagram.com/reel/Dfyn4QVAgJC/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 95
+   "adj": 96
   },
   {
    "chapter": 7,
@@ -702,19 +735,19 @@
    "secs": 30.66,
    "dedication": null,
    "extras": [],
-   "reach": 130,
-   "views": 158,
+   "reach": 131,
+   "views": 159,
    "likes": 5,
    "comments": 2,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 6560,
+   "ig_reels_avg_watch_time": 6704,
    "permalink": "https://www.instagram.com/reel/DfxQLmEj_y5/",
    "follows": null,
    "profile_visits": null,
    "joins": 1,
-   "adj": 130
+   "adj": 131
   },
   {
    "chapter": 6,
@@ -1051,11 +1084,11 @@
   }
  ],
  "totals": {
-  "posted": 30,
+  "posted": 31,
   "tehilim_comments": 2,
   "dms_sent": 2,
-  "reach_sum": 3403,
-  "views_sum": 4402,
+  "reach_sum": 3422,
+  "views_sum": 4431,
   "shares_sum": 143,
   "saves_sum": 13,
   "likes_sum": 281
@@ -1482,13 +1515,13 @@
    "likes": 5,
    "comments": 2,
    "type": "REELS",
-   "reach": 130,
-   "views": 158,
+   "reach": 131,
+   "views": 159,
    "saved": 0,
    "shares": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 6560,
-   "final": false
+   "ig_reels_avg_watch_time": 6704,
+   "final": true
   },
   "18116583380099560": {
    "timestamp": "2026-11-16T05:39:00+0000",
@@ -1497,12 +1530,12 @@
    "likes": 4,
    "comments": 0,
    "type": "REELS",
-   "reach": 95,
-   "views": 110,
+   "reach": 96,
+   "views": 112,
    "saved": 0,
    "shares": 12,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 3992,
+   "ig_reels_avg_watch_time": 3981,
    "final": false
   },
   "18101961014100140": {
@@ -1527,12 +1560,12 @@
    "likes": 5,
    "comments": 0,
    "type": "REELS",
-   "reach": 34,
-   "views": 64,
+   "reach": 35,
+   "views": 65,
    "saved": 0,
    "shares": 12,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 6343,
+   "ig_reels_avg_watch_time": 6194,
    "final": false
   },
   "18389190346230055": {
@@ -1542,12 +1575,12 @@
    "likes": 5,
    "comments": 0,
    "type": "REELS",
-   "reach": 59,
-   "views": 90,
+   "reach": 60,
+   "views": 91,
    "saved": 0,
    "shares": 14,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 5976,
+   "ig_reels_avg_watch_time": 5989,
    "final": false
   },
   "18040705976898948": {
@@ -1572,12 +1605,12 @@
    "likes": 16,
    "comments": 1,
    "type": "REELS",
-   "reach": 142,
-   "views": 173,
+   "reach": 143,
+   "views": 174,
    "saved": 1,
    "shares": 32,
    "total_interactions": 51,
-   "ig_reels_avg_watch_time": 5449,
+   "ig_reels_avg_watch_time": 5499,
    "final": false
   },
   "18026240768714189": {
@@ -1587,12 +1620,12 @@
    "likes": 15,
    "comments": 0,
    "type": "REELS",
-   "reach": 136,
-   "views": 179,
+   "reach": 137,
+   "views": 181,
    "saved": 0,
    "shares": 0,
    "total_interactions": 15,
-   "ig_reels_avg_watch_time": 6626,
+   "ig_reels_avg_watch_time": 6598,
    "final": false
   },
   "18122890130102926": {
@@ -1602,12 +1635,12 @@
    "likes": 12,
    "comments": 0,
    "type": "REELS",
-   "reach": 129,
-   "views": 160,
+   "reach": 130,
+   "views": 162,
    "saved": 0,
    "shares": 0,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 6983,
+   "ig_reels_avg_watch_time": 6970,
    "final": false
   },
   "18148944820601612": {
@@ -1677,12 +1710,12 @@
    "likes": 7,
    "comments": 0,
    "type": "REELS",
-   "reach": 135,
-   "views": 181,
+   "reach": 136,
+   "views": 184,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 8192,
+   "ig_reels_avg_watch_time": 8157,
    "final": false
   },
   "18083654552705227": {
@@ -1707,12 +1740,12 @@
    "likes": 10,
    "comments": 0,
    "type": "REELS",
-   "reach": 121,
-   "views": 147,
+   "reach": 124,
+   "views": 150,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 10,
-   "ig_reels_avg_watch_time": 13697,
+   "total_interactions": 11,
+   "ig_reels_avg_watch_time": 13436,
    "final": false
   },
   "18100960721656152": {
@@ -1722,12 +1755,12 @@
    "likes": 9,
    "comments": 0,
    "type": "REELS",
-   "reach": 72,
-   "views": 103,
+   "reach": 76,
+   "views": 108,
    "saved": 1,
    "shares": 0,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 3378,
+   "ig_reels_avg_watch_time": 3424,
    "final": false
   },
   "17906823480608020": {
@@ -1737,12 +1770,27 @@
    "likes": 19,
    "comments": 0,
    "type": "REELS",
-   "reach": 141,
-   "views": 176,
+   "reach": 145,
+   "views": 184,
    "saved": 1,
    "shares": 0,
    "total_interactions": 21,
-   "ig_reels_avg_watch_time": 8009,
+   "ig_reels_avg_watch_time": 7879,
+   "final": false
+  },
+  "18343826575272664": {
+   "timestamp": "2026-11-29T18:37:17+0000",
+   "permalink": "https://www.instagram.com/reel/DgVfPw1KZz9/",
+   "caption": "פרק כ\"ה | י\"ט כסלו תשפ\"ז 📖",
+   "likes": 0,
+   "comments": 0,
+   "type": "REELS",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
    "final": false
   }
  },
@@ -1763,12 +1811,12 @@
   "2026-11-26": 676,
   "2026-11-27": 676,
   "2026-11-28": 676,
-  "2026-11-29": 677
+  "2026-11-29": 678
  },
  "account": {
-  "followers": 677,
+  "followers": 678,
   "following": 203,
-  "media_count": 46,
+  "media_count": 47,
   "username": "tehilim_kol_yom",
   "website": "https://chat.whatsapp.com/Eh40Iv0LO9r9ZjLUgxeHQn",
   "day": {
@@ -1778,6 +1826,8 @@
    "accounts_engaged": 24,
    "total_interactions": 32,
    "follows_and_unfollows": null,
+   "follows_and_unfollows:FOLLOWER": 2,
+   "follows_and_unfollows:NON_FOLLOWER": 2,
    "profile_links_taps": 0
   },
   "week": {
@@ -1787,8 +1837,8 @@
    "accounts_engaged": 47,
    "total_interactions": 253,
    "follows_and_unfollows": null,
-   "follows_and_unfollows:FOLLOWER": 6,
-   "follows_and_unfollows:NON_FOLLOWER": 2,
+   "follows_and_unfollows:FOLLOWER": 8,
+   "follows_and_unfollows:NON_FOLLOWER": 4,
    "profile_links_taps": 0
   },
   "prevweek": {
@@ -1809,8 +1859,8 @@
    "accounts_engaged": 110,
    "total_interactions": 735,
    "follows_and_unfollows": null,
-   "follows_and_unfollows:FOLLOWER": 23,
-   "follows_and_unfollows:NON_FOLLOWER": 10,
+   "follows_and_unfollows:FOLLOWER": 25,
+   "follows_and_unfollows:NON_FOLLOWER": 12,
    "profile_links_taps": 0
   }
  },
@@ -1842,14 +1892,20 @@
   "2026-11-25": 2,
   "2026-11-26": 1,
   "2026-11-27": 1,
-  "2026-11-28": 0,
+  "2026-11-28": 2,
   "2026-11-29": 0
  },
  "recent_comments": [],
  "api_errors": [
+  "story 18407425984206096: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvYJEeHtgYzgxDM",
+  "story 18407425984206096 basic: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqAD76ak0myL00W",
+  "story 18407425984206096 nav: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZ2Ooz6BgmADMP0",
+  "story 18118830056146378: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFNJ-EDzUwMCv_2",
+  "story 18118830056146378 basic: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8iaGJLh7FXUiaM",
+  "story 18118830056146378 nav: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsOh8jNtNhm3EbU",
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-11-29T11:37+00:00",
+ "refreshed": "2026-11-29T18:40+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2146,6 +2202,14 @@
    "nav_tap_exit": 23,
    "nav_tap_forward": 59,
    "nav_tap_back": 1
+  },
+  "18407425984206096": {
+   "timestamp": "2026-11-29T18:38:42+0000",
+   "type": "הזמנה להקדשות"
+  },
+  "18118830056146378": {
+   "timestamp": "2026-11-29T18:37:57+0000",
+   "type": "פרק כ\"ה"
   }
  },
  "follow_log": {
@@ -2240,8 +2304,8 @@
    "followers": 676
   },
   "2026-11-28": {
-   "follows": 0,
-   "unfollows": 0,
+   "follows": 2,
+   "unfollows": 2,
    "profile_views": 7,
    "followers": 676
   }
@@ -2276,13 +2340,13 @@
  "hook": {
   "0": {
    "n": 5,
-   "watch": 0.129,
+   "watch": 0.128,
    "avg_reach": 83
   },
   "1": {
    "n": 8,
-   "watch": 0.222,
-   "avg_reach": 129
+   "watch": 0.221,
+   "avg_reach": 128
   }
  }
 }
