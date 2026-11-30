@@ -499,6 +499,22 @@
           "18407425984206096"
         ]
       ]
+    },
+    {
+      "chapter": 26,
+      "day": "2026-11-30",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-11-30T13:34+02:00",
+      "media_id": "18121231001098647",
+      "story_id": "17962635876015659",
+      "cta": 0,
+      "hook": 1,
+      "music": "r27_prelude_op_28_no_24",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
