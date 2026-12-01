@@ -515,6 +515,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 27,
+      "day": "2026-12-01",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "20:30",
+      "at": "2026-12-01T20:34+02:00",
+      "media_id": "18184393798431674",
+      "story_id": "17902126647396774",
+      "cta": 0,
+      "hook": 1,
+      "music": "r28_prelude_op_28_no_7",
+      "secs": 31.47,
+      "dedication": null,
+      "extras": []
     }
   ]
 }

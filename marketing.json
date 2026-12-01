@@ -1,9 +1,9 @@
 {
  "cta": {
   "0": {
-   "n": 4,
+   "n": 5,
    "n_ready": 4,
-   "reach": 538,
+   "reach": 539,
    "joins": 0,
    "shares": 2,
    "join_rate": 0.0,
@@ -23,7 +23,7 @@
   "2": {
    "n": 3,
    "n_ready": 3,
-   "reach": 406,
+   "reach": 407,
    "joins": 0,
    "shares": 15,
    "join_rate": 0.0,
@@ -68,7 +68,7 @@
    "level": "info",
    "title": "צמיחה בעוקבים",
    "text": "מעקב שבועי אחרי מספר העוקבים.",
-   "evidence": "לפני שבוע 673 → היום 677 (+4)"
+   "evidence": "לפני שבוע 673 → היום 676 (+3)"
   },
   {
    "id": "idea-collab",
@@ -97,7 +97,7 @@
   {
    "title": "האם ריילס קצרים נצפים עד הסוף יותר",
    "status": "testing",
-   "text": "בממוצע צופים ב-18% מהריל. ריילס קצרים (עד 45 שנ'): 18%, ארוכים: 18%."
+   "text": "בממוצע צופים ב-18% מהריל. ריילס קצרים (עד 45 שנ'): 17%, ארוכים: 18%."
   },
   {
    "title": "איזה פתיח מחזיק צופים יותר זמן",
@@ -150,7 +150,7 @@
   {
    "track": "r22_klaviersonate_nr_3_op_2_3_c_dur_ii_adagi",
    "n": 1,
-   "avg_reach": 138
+   "avg_reach": 139
   },
   {
    "track": "r16_handel_suite_vol_1_no_2_in_f_major_hwv_4",
@@ -170,7 +170,7 @@
   {
    "track": "r27_prelude_op_28_no_24",
    "n": 1,
-   "avg_reach": 123
+   "avg_reach": 124
   },
   {
    "track": "r24_nocturne_op_32_no_1_in_b_major",
@@ -190,6 +190,34 @@
  ],
  "reels": [
   {
+   "chapter": 27,
+   "day": "2026-12-01",
+   "kind": "cycle",
+   "day_kind": "weekday",
+   "slot": "20:30",
+   "at": "2026-12-01T20:34+02:00",
+   "media_id": "18184393798431674",
+   "story_id": "17902126647396774",
+   "cta": 0,
+   "hook": 1,
+   "music": "r28_prelude_op_28_no_7",
+   "secs": 31.47,
+   "dedication": null,
+   "extras": [],
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "permalink": "https://www.instagram.com/reel/DgaoqkVADff/",
+   "follows": null,
+   "profile_visits": null,
+   "joins": 0
+  },
+  {
    "chapter": 26,
    "day": "2026-11-30",
    "kind": "cycle",
@@ -204,19 +232,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 120,
-   "views": 146,
+   "reach": 121,
+   "views": 147,
    "likes": 6,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 7398,
+   "ig_reels_avg_watch_time": 7348,
    "permalink": "https://www.instagram.com/reel/DgXT17wA4U4/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 123
+   "adj": 124
   },
   {
    "chapter": 25,
@@ -364,19 +392,19 @@
      "18034999385860428"
     ]
    ],
-   "reach": 135,
-   "views": 175,
+   "reach": 136,
+   "views": 176,
    "likes": 14,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 8130,
+   "ig_reels_avg_watch_time": 8082,
    "permalink": "https://www.instagram.com/reel/DgLMAVJBMR0/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 138
+   "adj": 139
   },
   {
    "chapter": 20,
@@ -1124,11 +1152,11 @@
   }
  ],
  "totals": {
-  "posted": 32,
+  "posted": 33,
   "tehilim_comments": 2,
   "dms_sent": 2,
-  "reach_sum": 3695,
-  "views_sum": 4782,
+  "reach_sum": 3697,
+  "views_sum": 4784,
   "shares_sum": 145,
   "saves_sum": 13,
   "likes_sum": 296
@@ -1606,7 +1634,7 @@
    "shares": 12,
    "total_interactions": 17,
    "ig_reels_avg_watch_time": 6043,
-   "final": false
+   "final": true
   },
   "18389190346230055": {
    "timestamp": "2026-11-17T20:55:10+0000",
@@ -1765,12 +1793,12 @@
    "likes": 14,
    "comments": 0,
    "type": "REELS",
-   "reach": 135,
-   "views": 175,
+   "reach": 136,
+   "views": 176,
    "saved": 1,
    "shares": 0,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 8130,
+   "ig_reels_avg_watch_time": 8082,
    "final": false
   },
   "18134177428833765": {
@@ -1840,12 +1868,27 @@
    "likes": 6,
    "comments": 0,
    "type": "REELS",
-   "reach": 120,
-   "views": 146,
+   "reach": 121,
+   "views": 147,
    "saved": 0,
    "shares": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 7398,
+   "ig_reels_avg_watch_time": 7348,
+   "final": false
+  },
+  "18184393798431674": {
+   "timestamp": "2026-12-01T18:35:19+0000",
+   "permalink": "https://www.instagram.com/reel/DgaoqkVADff/",
+   "caption": "פרק כ\"ז | כ\"א כסלו תשפ\"ז 📖",
+   "likes": 0,
+   "comments": 0,
+   "type": "REELS",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
    "final": false
   }
  },
@@ -1868,12 +1911,12 @@
   "2026-11-28": 676,
   "2026-11-29": 678,
   "2026-11-30": 677,
-  "2026-12-01": 677
+  "2026-12-01": 676
  },
  "account": {
-  "followers": 677,
+  "followers": 676,
   "following": 203,
-  "media_count": 48,
+  "media_count": 49,
   "username": "tehilim_kol_yom",
   "website": "https://chat.whatsapp.com/Eh40Iv0LO9r9ZjLUgxeHQn",
   "day": {
@@ -1883,6 +1926,8 @@
    "accounts_engaged": 9,
    "total_interactions": 11,
    "follows_and_unfollows": null,
+   "follows_and_unfollows:FOLLOWER": 0,
+   "follows_and_unfollows:NON_FOLLOWER": 1,
    "profile_links_taps": 0
   },
   "week": {
@@ -1893,7 +1938,7 @@
    "total_interactions": 106,
    "follows_and_unfollows": null,
    "follows_and_unfollows:FOLLOWER": 7,
-   "follows_and_unfollows:NON_FOLLOWER": 3,
+   "follows_and_unfollows:NON_FOLLOWER": 4,
    "profile_links_taps": 0
   },
   "prevweek": {
@@ -1915,7 +1960,7 @@
    "total_interactions": 758,
    "follows_and_unfollows": null,
    "follows_and_unfollows:FOLLOWER": 25,
-   "follows_and_unfollows:NON_FOLLOWER": 10,
+   "follows_and_unfollows:NON_FOLLOWER": 11,
    "profile_links_taps": 0
   }
  },
@@ -1952,10 +1997,12 @@
  },
  "recent_comments": [],
  "api_errors": [
-  "story 17962635876015659 nav: Instagram API 400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '17962635876015659' does not exist, cannot be loaded due to missing permissions,",
+  "story 17902126647396774: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEBmEqza8eS861A",
+  "story 17902126647396774 basic: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Af8aFSBpZW1jdIv",
+  "story 17902126647396774 nav: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A31pHhI2SKJsGn_",
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-01T11:36+00:00",
+ "refreshed": "2026-12-01T18:36+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2289,6 +2336,10 @@
    "nav_tap_exit": 11,
    "nav_tap_forward": 52,
    "nav_swipe_forward": 11
+  },
+  "17902126647396774": {
+   "timestamp": "2026-12-01T18:35:53+0000",
+   "type": "פרק כ\"ז"
   }
  },
  "follow_log": {
@@ -2396,7 +2447,7 @@
   },
   "2026-11-30": {
    "follows": 0,
-   "unfollows": 0,
+   "unfollows": 1,
    "profile_views": 5,
    "followers": 677
   }
