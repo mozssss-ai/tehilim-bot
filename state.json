@@ -531,6 +531,27 @@
       "secs": 31.47,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 28,
+      "day": "2026-12-02",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-02T13:35+02:00",
+      "media_id": "17915564151663572",
+      "story_id": "18362941465172617",
+      "cta": 3,
+      "hook": 1,
+      "music": "r29_robert_schumann_scenes_from_childhood_op",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": [
+        [
+          "invite_story",
+          "18031593029699232"
+        ]
+      ]
     }
   ]
 }
