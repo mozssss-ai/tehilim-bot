@@ -552,6 +552,22 @@
           "18031593029699232"
         ]
       ]
+    },
+    {
+      "chapter": 29,
+      "day": "2026-12-03",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "20:30",
+      "at": "2026-12-03T20:34+02:00",
+      "media_id": "18121316218825966",
+      "story_id": "18080062343476093",
+      "cta": 0,
+      "hook": 1,
+      "music": "r30_robert_schumann_scenes_from_childhood_op",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
