@@ -568,6 +568,31 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 30,
+      "day": "2026-12-04",
+      "kind": "cycle",
+      "day_kind": "erev",
+      "slot": "12:00",
+      "at": "2026-12-04T12:15+02:00",
+      "media_id": "18043206128852533",
+      "story_id": "17997253473074874",
+      "cta": 2,
+      "hook": 1,
+      "music": "r31_robert_schumann_scenes_from_childhood_op",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": [
+        [
+          "shabbat_story",
+          "18226525750351986"
+        ],
+        [
+          "holiday_story",
+          "18168615865496353"
+        ]
+      ]
     }
   ]
 }
