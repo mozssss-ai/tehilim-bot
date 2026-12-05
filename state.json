@@ -593,6 +593,27 @@
           "18168615865496353"
         ]
       ]
+    },
+    {
+      "chapter": 31,
+      "day": "2026-12-05",
+      "kind": "cycle",
+      "day_kind": "holy",
+      "slot": null,
+      "at": "2026-12-05T20:34+02:00",
+      "media_id": "18124976822080914",
+      "story_id": "18651271420015582",
+      "cta": 2,
+      "hook": 1,
+      "music": "r32_robert_schumann_scenes_from_childhood_op",
+      "secs": 47.89,
+      "dedication": null,
+      "extras": [
+        [
+          "holiday_story",
+          "17895227844619389"
+        ]
+      ]
     }
   ]
 }
