@@ -180,6 +180,9 @@ def cta_index(day: dt.date) -> int:
     הצטרפויות (תגובות "תהילים" ביחס לחשיפה), ובחלק מהימים נוסח אחר – כדי להמשיך לבדוק."""
     import random
     variants = CONFIG.get("cta_variants") or [""]
+    force = CONFIG.get("cta_force") or {}  # ניסוי שמשה חיים אישר – נוסח קבוע עד תאריך מסוים
+    if force.get("index") is not None and day.isoformat() <= force.get("until", ""):
+        return int(force["index"]) % len(variants)
     m = json.loads(MARKETING_FILE.read_text(encoding="utf-8")) if MARKETING_FILE.exists() else {}
     stats = m.get("cta", {})
     counts = [stats.get(str(i), {}).get("n", 0) for i in range(len(variants))]
@@ -354,6 +357,19 @@ def build_video(unit: dict, out: Path) -> Path:
                 music = pool[unit["chapter"] % len(pool)]
     except Exception:
         pass
+    # ניסוי מוזיקה שמשה חיים אישר: בימי חול, לסירוגין לפי זוגיות הפרק – פרק זוגי עם קטע מהרשימה
+    # (שומאן "סצנות ילדים"), פרק אי-זוגי עם קטע רגיל שאינו מהרשימה, כדי להשוות ביניהם
+    mt = CONFIG.get("music_test") or {}
+    today = dt.datetime.now(TZ).date()
+    if tracks and mt.get("tracks") and today.isoformat() <= mt.get("until", "") and day_kind(today) == "weekday":
+        pool = [t for t in tracks if t.name.split("_")[0] in mt["tracks"]]
+        rest = [t for t in tracks if t not in pool]
+        if pool and rest:
+            if unit["chapter"] % 2 == 0:
+                music = pool[(unit["chapter"] // 2) % len(pool)]
+            elif music in pool:
+                music = rest[unit["chapter"] % len(rest)]
+            BUILT["music_test"] = "test" if music in pool else "control"
     BUILT["music"], BUILT["secs"] = music.stem if music.exists() else None, total
     if music.exists():
         cmd += ["-stream_loop", "-1", "-i", str(music)]

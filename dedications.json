@@ -1,5 +1,13 @@
 {
-  "queue": [],
+  "queue": [
+    {
+      "id": "m1796584776",
+      "user_id": null,
+      "username": "ידני",
+      "text": "לרפואת רחל חייה בת שרה",
+      "received": "2026-12-06T21:19+02:00"
+    }
+  ],
   "done": [],
   "seen": [
     "bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQ1NTYwNjUwNTg0ODozNDAyODIzNjY4NDE3MTAzMDEyNDQyNjAyMTA3MDMxNzQyMjM5MzQ6MzMwNzIzODcxNzI5NDYyMzY2MjE1NjE5MzgxMzcwNTUyMzIZD",

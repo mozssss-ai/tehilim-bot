@@ -33,7 +33,7 @@ def main():
     uid, username = bot.connect(token)
     G = bot.GRAPH
     media = bot.ig_request("GET", f"{G}/{uid}/media", params={
-        "fields": "id,timestamp", "limit": 25, "access_token": token}).get("data", [])
+        "fields": "id,timestamp,caption", "limit": 25, "access_token": token}).get("data", [])
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)  # הודעה פרטית אפשרית עד 7 ימים
     changed = False
     for m in media:
@@ -46,17 +46,21 @@ def main():
         except RuntimeError as e:
             print("לא הצלחתי לקרוא תגובות:", str(e)[:300])
             continue
+        # בריילס שבהם הכיתוב מבקש לכתוב "אמן" (ניסוי שאושר ב-06/12/2026) – גם "אמן" מקבל קישור
+        kws = keywords + (["אמן"] if 'כתבו "אמן"' in (m.get("caption") or "") else [])
         for c in comments:
             if c["id"] in done_ids or c.get("username") == username:
                 continue
-            if not any(k in (c.get("text") or "") for k in keywords):
+            kw = next((k for k in kws if k in (c.get("text") or "")), None)
+            if not kw:
                 continue
             rec = {"comment_id": c["id"], "media_id": m["id"], "at": dt.datetime.now(bot.TZ).isoformat(timespec="minutes"),
-                   "dm": False, "reply": False}
+                   "dm": False, "reply": False, "keyword": kw}
             try:
                 bot.ig_request("POST", f"{G}/{uid}/messages", json={
                     "recipient": {"comment_id": c["id"]},
-                    "message": {"text": cfg["dm_message"].format(group_link=cfg["whatsapp_link"])}},
+                    "message": {"text": cfg["dm_message"].format(group_link=cfg["whatsapp_link"])
+                                .replace('שכתבת "תהילים"', f'שכתבת "{kw}"')}},
                     params={"access_token": token})
                 rec["dm"] = True
             except RuntimeError as e:

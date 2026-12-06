@@ -319,6 +319,28 @@ def story_override(day, texts):
     return (o.get("title") or texts[0], o.get("subtitle", texts[1]), texts[2])
 
 
+def story_jobs(day, today):
+    """הסטוריז הנוספים של היום, לפי הסדר: [(שם, פונקציה שבונה את הסרטון)]."""
+    jobs = []
+    if CFG.get("shabbat_story") and bot.day_kind(day) == "erev" and day == today:
+        def shabbat():
+            title, sub, q = story_override(day, shabbat_texts(day))
+            return card_video(design.shabbat_story(title, sub, OUT / "shabbat.png", q), OUT / "shabbat.mp4",
+                              12 if erev_track(day) else 8, erev_track(day))
+        jobs.append(("shabbat_story", shabbat))
+    ms = minor_story(day) if day == today else None
+    if ms and CFG.get("holiday_stories", True):
+        def holiday():
+            o = load_ovr().get("story", {}).get(day.isoformat()) or {}
+            png = design.shabbat_story(o.get("title") or ms["title"], o.get("subtitle", ms["subtitle"]), OUT / "holiday.png",
+                                       ms["question"], ms["icon"], ms["lit"])
+            return card_video(png, OUT / "holiday.mp4", 12, ms["track"])
+        jobs.append(("holiday_story", holiday))
+    if day == today and CFG.get("dedications") and today.weekday() in CFG.get("dedication_invite_days", [6, 2]):
+        jobs.append(("invite_story", lambda: card_video(design.invite_story(OUT / "invite.png"), OUT / "invite.mp4", 8)))
+    return jobs
+
+
 def after_reel(unit, day, kind, media_id, token, publish):
     """רץ אחרי שהריל היומי (והסטורי שלו) עלו."""
     OUT.mkdir(exist_ok=True)
@@ -327,21 +349,14 @@ def after_reel(unit, day, kind, media_id, token, publish):
     already = {x[0] for p in bot.load_state()["posted"] if p.get("at", "")[:10] == today.isoformat()
                for x in (p.get("extras") or [])}
     daily = kind == "cycle"  # סטוריז נוספים רק אחרי הפרק היומי (לא אחרי השלמות), ופעם אחת ביום
-    if daily and "shabbat_story" not in already and CFG.get("shabbat_story") \
-            and bot.day_kind(day) == "erev" and day == today:
-        title, sub, q = story_override(day, shabbat_texts(day))
-        v = card_video(design.shabbat_story(title, sub, OUT / "shabbat.png", q), OUT / "shabbat.mp4",
-                       12 if erev_track(day) else 8, erev_track(day))
-        done.append(("shabbat_story", publish(v, "", token, "STORIES")))
-    ms = minor_story(day) if day == today else None
-    if daily and ms and "holiday_story" not in already and CFG.get("holiday_stories", True):
-        o = load_ovr().get("story", {}).get(day.isoformat()) or {}
-        png = design.shabbat_story(o.get("title") or ms["title"], o.get("subtitle", ms["subtitle"]), OUT / "holiday.png",
-                                   ms["question"], ms["icon"], ms["lit"])
-        done.append(("holiday_story", publish(card_video(png, OUT / "holiday.mp4", 12, ms["track"]), "", token, "STORIES")))
-    if daily and day == today and "invite_story" not in already and CFG.get("dedications") and today.weekday() in CFG.get("dedication_invite_days", [6, 2]):
-        v = card_video(design.invite_story(OUT / "invite.png"), OUT / "invite.mp4", 8)
-        done.append(("invite_story", publish(v, "", token, "STORIES")))
+    # אם מוגדר מרווח (אושר ב-06/12/2026) – הסטוריז הנוספים עולים בהמשך היום, אחד בכל פעם (post_pending_stories)
+    # בערב שבת/חג, אם הריל עלה מאוחר ואין זמן לחכות – עולים מיד כמו קודם
+    late_erev = bot.day_kind(today) == "erev" and \
+        dt.datetime.now(bot.TZ) >= bot.sunset(today) - dt.timedelta(minutes=150)
+    if daily and (not CFG.get("extra_story_delay_minutes") or late_erev):
+        for name, make in story_jobs(day, today):
+            if name not in already:
+                done.append((name, publish(make(), "", token, "STORIES")))
     if CFG.get("siyum_reel") and unit["chapter"] == 150 and kind == "cycle":
         v = card_video(design.siyum_card(OUT / "siyum.png"), OUT / "siyum.mp4", 12)
         cap = ("סיימנו יחד את ספר התהילים! 🎉📖\nתודה לכל מי שאמר איתנו, פרק אחרי פרק.\n"
@@ -354,3 +369,66 @@ def after_reel(unit, day, kind, media_id, token, publish):
         except Exception as e:
             print("סטורי סיום נכשל:", e)
     return done
+
+
+# ---------------------------------------------------------------- delayed extra stories
+def pending_story(now):
+    """מחזיר (רשומת הריל של היום, שם, פונקציה) אם הגיע הזמן לסטורי הנוסף הבא, אחרת None.
+    כל סטורי נוסף עולה extra_story_delay_minutes אחרי הריל/הסטורי הקודם, אחד בכל הרצה.
+    בערב שבת/חג – לכל המאוחר שעה לפני כניסת השבת, ולעולם לא בשבת ובחג."""
+    delay = CFG.get("extra_story_delay_minutes")
+    if not delay or bot.is_forbidden(now) or bot.is_forbidden(now + dt.timedelta(minutes=45)):
+        return None
+    today = now.date()
+    posted = bot.load_state()["posted"]
+    recs = [p for p in posted if p.get("kind") == "cycle" and p.get("day") == today.isoformat()
+            and p.get("at", "")[:10] == today.isoformat()]
+    if not recs:
+        return None
+    rec = recs[-1]
+    already = {x[0] for p in posted if p.get("at", "")[:10] == today.isoformat() for x in (p.get("extras") or [])}
+    jobs = [j for j in story_jobs(today, today) if j[0] not in already]
+    if not jobs:
+        return None
+    last = dt.datetime.fromisoformat(rec.get("extras_at") or rec["at"])
+    due = last + dt.timedelta(minutes=delay)
+    if bot.day_kind(today) == "erev":
+        due = min(due, bot.sunset(today) - dt.timedelta(minutes=130))
+    if now < due:
+        return None
+    return rec, jobs[0][0], jobs[0][1]
+
+
+def post_pending_stories(now, token):
+    job = pending_story(now)
+    if not job:
+        print("אין סטורי נוסף שממתין עכשיו.")
+        return
+    _, name, make = job
+    OUT.mkdir(exist_ok=True)
+    sid = bot.publish(make(), "", token, "STORIES")
+    state = bot.load_state()
+    rec = [p for p in state["posted"] if p.get("kind") == "cycle" and p.get("day") == now.date().isoformat()
+           and p.get("at", "")[:10] == now.date().isoformat()][-1]
+    rec.setdefault("extras", []).append([name, sid])
+    rec["extras_at"] = now.isoformat(timespec="minutes")
+    bot.save_state(state)
+    print(f"עלה סטורי נוסף: {name} ({sid})")
+
+
+if __name__ == "__main__":
+    import argparse
+    import os
+    import sys
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--stories-due", action="store_true", help="exit 0 אם יש סטורי נוסף שצריך לעלות עכשיו")
+    ap.add_argument("--post-stories", action="store_true")
+    ap.add_argument("--now", help="ISO time, for testing")
+    a = ap.parse_args()
+    now = dt.datetime.fromisoformat(a.now).astimezone(bot.TZ) if a.now else dt.datetime.now(bot.TZ)
+    if a.stories_due:
+        j = pending_story(now)
+        print(f"due: {j[1]}" if j else "no extra story due")
+        sys.exit(0 if j else 1)
+    if a.post_stories:
+        post_pending_stories(now, os.environ.get("IG_TOKEN", ""))

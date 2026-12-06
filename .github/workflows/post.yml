@@ -45,6 +45,16 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python bot.py
+      - name: extra stories (holiday / invite), spaced after the reel
+        if: always()
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          if python extras.py --stories-due; then
+            which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+            python extras.py --post-stories
+          fi
       - name: answer "תהילים" comments
         if: always()
         continue-on-error: true
