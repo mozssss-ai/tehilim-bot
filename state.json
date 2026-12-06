@@ -614,6 +614,31 @@
           "17895227844619389"
         ]
       ]
+    },
+    {
+      "chapter": 32,
+      "day": "2026-12-06",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-06T13:34+02:00",
+      "media_id": "18445238683182795",
+      "story_id": "18118819562035466",
+      "cta": 1,
+      "hook": 1,
+      "music": "r33_robert_schumann_scenes_from_childhood_op",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": [
+        [
+          "holiday_story",
+          "17957056326344616"
+        ],
+        [
+          "invite_story",
+          "18228388168341235"
+        ]
+      ]
     }
   ]
 }
