@@ -73,18 +73,48 @@
       "reach": 76,
       "slot": "12:00",
       "day_kind": "erev"
+    },
+    "18343826575272664": {
+      "reach": 135,
+      "slot": "20:30",
+      "day_kind": "weekday"
+    },
+    "18121231001098647": {
+      "reach": 127,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "18184393798431674": {
+      "reach": 137,
+      "slot": "20:30",
+      "day_kind": "weekday"
+    },
+    "17915564151663572": {
+      "reach": 1053,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "18121316218825966": {
+      "reach": 604,
+      "slot": "20:30",
+      "day_kind": "weekday"
+    },
+    "18043206128852533": {
+      "reach": 128,
+      "slot": "12:00",
+      "day_kind": "erev"
     }
   },
   "report": {
     "weekday": {
       "20:30": {
-        "avg_reach": 105,
-        "reels": 3,
+        "avg_reach": 198,
+        "reels": 6,
         "followers_online": 255
       },
       "13:30": {
-        "avg_reach": 134,
-        "reels": 3,
+        "avg_reach": 316,
+        "reels": 5,
         "followers_online": 241
       }
     },
@@ -95,14 +125,14 @@
         "followers_online": 241
       },
       "12:00": {
-        "avg_reach": 76,
-        "reels": 1,
+        "avg_reach": 102,
+        "reels": 2,
         "followers_online": 241
       }
     }
   },
-  "updated": "2026-11-29T15:54+00:00",
-  "online_raw": "{\"data\":[{\"id\":\"17841455606505848/insights/online_followers/lifetime\",\"name\":\"online_followers\",\"period\":\"lifetime\",\"values\":[{\"value\":{},\"end_time\":\"2026-11-28T08:00:00+0000\"},{\"value\":{},\"end_time\":\"2026-11-29T08:00:00+0000\"}],\"title\":\"עוקבים ברשת\",\"description\":\"מספר העוקבים הכולל של פרופיל זה שהיו מחוברים בפרק הזמן שצויין\"}],\"paging\":{\"previous\":\"https://graph.facebook.com/v27.0/17841455606505",
+  "updated": "2026-12-06T15:59+00:00",
+  "online_raw": "{\"data\":[{\"id\":\"17841455606505848/insights/online_followers/lifetime\",\"name\":\"online_followers\",\"period\":\"lifetime\",\"values\":[{\"value\":{},\"end_time\":\"2026-12-05T08:00:00+0000\"},{\"value\":{},\"end_time\":\"2026-12-06T08:00:00+0000\"}],\"title\":\"עוקבים ברשת\",\"description\":\"מספר העוקבים הכולל של פרופיל זה שהיו מחוברים בפרק הזמן שצויין\"}],\"paging\":{\"previous\":\"https://graph.facebook.com/v27.0/17841455606505",
   "online_source": "manual",
   "online_followers_api": {
     "0": 128,
