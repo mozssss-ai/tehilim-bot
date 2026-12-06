@@ -657,12 +657,23 @@ def main():
     if CONFIG.get("reel_cover", True) and cov.exists():
         COVER["url"] = (f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'mozssss-ai/tehilim-bot')}"
                         f"/main/docs/6dd35a90fba60637/covers/{unit['chapter']:03d}.jpg")
-    try:
-        media_id = publish_reel(video, text, os.environ["IG_TOKEN"])
-    except RuntimeError as e:
-        if not COVER.get("url"):
-            raise
-        print("העלאה עם תמונת שער נכשלה – מנסה בלי:", str(e)[:300])
+    # תמונת השער: אם אינסטגרם לא מצליח להוריד אותה מכתובת אחת – מנסים כתובת שנייה (GitHub Pages),
+    # ורק אם גם זה נכשל מעלים בלי שער (כדי שהפרק יעלה בכל מקרה)
+    cover_urls = [COVER["url"]] if COVER.get("url") else []
+    if cover_urls:
+        cover_urls.append(f"https://mozssss-ai.github.io/tehilim-bot/6dd35a90fba60637/covers/{unit['chapter']:03d}.jpg")
+    media_id = None
+    for i, cu in enumerate(cover_urls):
+        COVER["url"] = cu
+        try:
+            media_id = publish_reel(video, text, os.environ["IG_TOKEN"])
+            break
+        except RuntimeError as e:
+            print(f"העלאה עם תמונת שער ({i + 1}/{len(cover_urls)}) נכשלה:", str(e)[:300])
+            time.sleep(20)
+    if media_id is None:
+        if cover_urls:
+            print("מעלה בלי תמונת שער")
         COVER.clear()
         media_id = publish_reel(video, text, os.environ["IG_TOKEN"])
     COVER.clear()
