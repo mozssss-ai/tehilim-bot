@@ -639,6 +639,22 @@
           "18228388168341235"
         ]
       ]
+    },
+    {
+      "chapter": 33,
+      "day": "2026-12-07",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-07T13:34+02:00",
+      "media_id": "18116006861138861",
+      "story_id": "18120104699598739",
+      "cta": 4,
+      "hook": 1,
+      "music": "r40_schubert_piano_sonata_no_14_in_a_minor_d",
+      "secs": 33.46,
+      "dedication": "לרפואת רחל חייה בת שרה",
+      "extras": []
     }
   ]
 }
