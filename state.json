@@ -654,7 +654,13 @@
       "music": "r40_schubert_piano_sonata_no_14_in_a_minor_d",
       "secs": 33.46,
       "dedication": "לרפואת רחל חייה בת שרה",
-      "extras": []
+      "extras": [
+        [
+          "holiday_story",
+          "18153405934630948"
+        ]
+      ],
+      "extras_at": "2026-12-07T20:34+02:00"
     }
   ]
 }
