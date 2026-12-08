@@ -661,6 +661,22 @@
         ]
       ],
       "extras_at": "2026-12-07T20:34+02:00"
+    },
+    {
+      "chapter": 34,
+      "day": "2026-12-08",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-08T13:34+02:00",
+      "media_id": "18020676671973479",
+      "story_id": "18210753079369845",
+      "cta": 4,
+      "hook": 0,
+      "music": "r34_robert_schumann_scenes_from_childhood_op",
+      "secs": 36.09,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
