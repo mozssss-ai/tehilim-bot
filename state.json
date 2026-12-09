@@ -683,6 +683,22 @@
         ]
       ],
       "extras_at": "2026-12-08T20:34+02:00"
+    },
+    {
+      "chapter": 35,
+      "day": "2026-12-09",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "18:30",
+      "at": "2026-12-09T20:36+02:00",
+      "media_id": "17958712527338235",
+      "story_id": "18111949241357595",
+      "cta": 4,
+      "hook": 1,
+      "music": "r36_satie_gymnopedie_no_1_performed_by_micha",
+      "secs": 49.7,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
