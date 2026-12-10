@@ -86,7 +86,9 @@ def apply_dedication(unit: dict, ded: dict) -> dict:
 
 def dedication_caption(text: str, ded: dict) -> str:
     lines = text.split("\n")
-    lines.insert(1, f"🕯️ הפרק מוקדש {ded['text']}")
+    t = ded["text"]
+    icon = "🕯️" if re.search(r"נשמת|לעילוי|ז\"ל|זצ\"ל", t) else "🙏"  # נר רק לעילוי נשמה
+    lines.insert(1, f"{icon} הפרק מוקדש {t}")
     return "\n".join(lines)
 
 
@@ -98,7 +100,8 @@ def finish_dedication(ded: dict, unit: dict, media_id: str, token: str):
     try:
         link = bot.ig_request("GET", f"{bot.GRAPH}/{media_id}",
                               params={"fields": "permalink", "access_token": token}).get("permalink", "")
-        send_dm(ded["user_id"], f"הפרק של היום – פרק {bot.gematria(unit['chapter'])} – מוקדש {ded['text']} 🕯️\n"
+        icon = "🕯️" if re.search(r"נשמת|לעילוי|ז\"ל|זצ\"ל", ded["text"]) else "🙏"
+        send_dm(ded["user_id"], f"הפרק של היום – פרק {bot.gematria(unit['chapter'])} – מוקדש {ded['text']} {icon}\n"
                                 f"{link}\nשתפו אותו עם המשפחה והחברים, ושתהיה בשורה טובה 🙏", token)
         rec["notified"] = True
     except Exception as e:  # מחוץ לחלון של 24 שעות אינסטגרם לא מאפשר לשלוח – הם כבר קיבלו תאריך מראש

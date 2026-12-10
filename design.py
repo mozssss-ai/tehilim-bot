@@ -317,21 +317,38 @@ def intro_frames(out_dir, secs=1.6, fps=30):
 
 
 def dedicate(src, line, out):
-    """פס הקדשה בתחתית התמונה, בלי לכסות את הטקסט של הפרק."""
+    """הקדשה בתוך העמוד, במקום אזור הפרסום שבתחתית (לוגו/הצטרפו/QR) – באותו גודל בדיוק (1080x1920),
+    כדי שהתמונה לא תימתח ולא תיחתך בריל. הטקסט של הפרק לא מכוסה."""
+    import numpy as np
     im = Image.open(src).convert("RGB")
     w, h = im.size
-    band = int(h * 0.075)
-    canvas = Image.new("RGB", (w, h + band), NAVY)
-    canvas.paste(im, (0, 0))
-    d = ImageDraw.Draw(canvas)
-    d.line((0, h, w, h), fill=GOLD, width=max(3, band // 18))
-    size = int(band * 0.42)
+    # איפה נגמר הטקסט של הפרק (השורה הכהה האחרונה לפני אזור הלוגו)
+    a = np.asarray(im.convert("L").crop((int(w * .18), int(h * .23), int(w * .82), int(h * .74))))
+    rows = np.where((a < 110).sum(1) > 4)[0]
+    text_end = int(h * .23) + (int(rows[-1]) if len(rows) else 0)
+    y0 = max(text_end + int(h * .02), int(h * .73))
+    y1 = int(h * .965)
+    # מכסים את אזור הפרסום בצבע הכרטיס, ומעליו לוח הקדשה
+    card = im.getpixel((w // 2, y0 - 6))
+    d = ImageDraw.Draw(im)
+    d.rectangle((int(w * .08), y0, int(w * .92), y1), fill=card)
+    pad = int(w * .1)
+    top, bot = y0 + int(h * .015), y1 - int(h * .015)
+    d.rounded_rectangle((pad, top, w - pad, bot), radius=int(w * .05), fill=NAVY, outline=GOLD, width=6)
+    head, _, name = line.partition("מוקדש ")
+    head = (head + "מוקדש").strip() if name else ""
+    name = name or line
+    cy = (top + bot) // 2
+    if head:
+        text(d, (w // 2, cy - int(h * .035)), head, HEB(46, 600), fill=GOLD)
+    size = 78
     f = SEC(size)
-    while d.textlength(line, font=f, direction="rtl") > w * 0.9 and size > 12:
+    while d.textlength(name, font=f, direction="rtl") > (w - 2 * pad) * .88 and size > 30:
         size -= 2
         f = SEC(size)
-    text(d, (w // 2, h + band // 2), line, f, fill=WHITE)
-    canvas.save(out)
+    text(d, (w // 2, cy + (int(h * .022) if head else 0)), name, f, fill=WHITE)
+    d.line((w // 2 - 70, bot - int(h * .022), w // 2 + 70, bot - int(h * .022)), fill=GOLD, width=3)
+    im.save(out)
     return out
 
 
