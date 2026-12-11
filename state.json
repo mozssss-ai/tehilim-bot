@@ -715,6 +715,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 37,
+      "day": "2026-12-11",
+      "kind": "cycle",
+      "day_kind": "erev",
+      "slot": "12:00",
+      "at": "2026-12-11T13:34+02:00",
+      "media_id": "17965665702253083",
+      "story_id": "18113710874260960,18024152276958973",
+      "cta": 4,
+      "hook": 1,
+      "music": "r38_satie_gymnopedie_no_3_performed_by_micha",
+      "secs": 64.92,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
