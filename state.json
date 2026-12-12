@@ -731,6 +731,22 @@
       "secs": 64.92,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 38,
+      "day": "2026-12-12",
+      "kind": "cycle",
+      "day_kind": "holy",
+      "slot": null,
+      "at": "2026-12-12T20:34+02:00",
+      "media_id": "18104069993543880",
+      "story_id": "18126151661034986",
+      "cta": 4,
+      "hook": 0,
+      "music": "r39_schubert_piano_sonata_no_13_in_a_major_d",
+      "secs": 36.489999999999995,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
