@@ -103,36 +103,76 @@
       "reach": 128,
       "slot": "12:00",
       "day_kind": "erev"
+    },
+    "18445238683182795": {
+      "reach": 1205,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "18116006861138861": {
+      "reach": 169,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "18020676671973479": {
+      "reach": 140,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "17958712527338235": {
+      "reach": 863,
+      "slot": "18:30",
+      "day_kind": "weekday"
+    },
+    "17946987576374619": {
+      "reach": 137,
+      "slot": "14:30",
+      "day_kind": "weekday"
+    },
+    "17965665702253083": {
+      "reach": 126,
+      "slot": "12:00",
+      "day_kind": "erev"
     }
   },
   "report": {
     "weekday": {
       "20:30": {
-        "avg_reach": 198,
+        "avg_reach": 199,
         "reels": 6,
         "followers_online": 255
       },
       "13:30": {
-        "avg_reach": 316,
-        "reels": 5,
+        "avg_reach": 386,
+        "reels": 8,
         "followers_online": 241
+      },
+      "18:30": {
+        "avg_reach": 854,
+        "reels": 1,
+        "followers_online": 262
+      },
+      "14:30": {
+        "avg_reach": 136,
+        "reels": 1,
+        "followers_online": 248
       }
     },
     "erev": {
       "13:30": {
-        "avg_reach": 44,
+        "avg_reach": 46,
         "reels": 1,
         "followers_online": 241
       },
       "12:00": {
-        "avg_reach": 102,
-        "reels": 2,
+        "avg_reach": 110,
+        "reels": 3,
         "followers_online": 241
       }
     }
   },
-  "updated": "2026-12-06T15:59+00:00",
-  "online_raw": "{\"data\":[{\"id\":\"17841455606505848/insights/online_followers/lifetime\",\"name\":\"online_followers\",\"period\":\"lifetime\",\"values\":[{\"value\":{},\"end_time\":\"2026-12-05T08:00:00+0000\"},{\"value\":{},\"end_time\":\"2026-12-06T08:00:00+0000\"}],\"title\":\"עוקבים ברשת\",\"description\":\"מספר העוקבים הכולל של פרופיל זה שהיו מחוברים בפרק הזמן שצויין\"}],\"paging\":{\"previous\":\"https://graph.facebook.com/v27.0/17841455606505",
+  "updated": "2026-12-13T22:22+00:00",
+  "online_raw": "{\"data\":[{\"id\":\"17841455606505848/insights/online_followers/lifetime\",\"name\":\"online_followers\",\"period\":\"lifetime\",\"values\":[{\"value\":{\"0\":99,\"1\":108,\"2\":117,\"3\":111,\"4\":111,\"5\":106,\"6\":119,\"7\":280,\"8\":321,\"9\":300,\"10\":294,\"11\":303,\"12\":275,\"13\":258,\"14\":204,\"15\":162,\"16\":112,\"17\":70,\"18\":55,\"19\":73,\"20\":120,\"21\":192,\"22\":206,\"23\":236},\"end_time\":\"2026-12-12T08:00:00+0000\"},{\"value\":{},\"end_time\"",
   "online_source": "manual",
   "online_followers_api": {
     "0": 128,
