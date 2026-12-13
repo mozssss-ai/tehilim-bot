@@ -747,6 +747,22 @@
       "secs": 36.489999999999995,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 39,
+      "day": "2026-12-13",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-13T13:34+02:00",
+      "media_id": "18041919002892668",
+      "story_id": "18042386804654775",
+      "cta": 4,
+      "hook": 1,
+      "music": "r40_schubert_piano_sonata_no_14_in_a_minor_d",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
