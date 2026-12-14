@@ -1,14 +1,5 @@
 {
-  "queue": [
-    {
-      "id": "bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQ1NTYwNjUwNTg0ODozNDAyODIzNjY4NDE3MTAzMDEyNDQyNzYyMzExNTA2MjEyODk3Njg6MzMxNTIwMTcwOTI5Mzk3NTU0MzI1MTk5MDc2MDcwNTIyODgZD",
-      "user_id": "1147044884875826",
-      "username": "orel._.avraham",
-      "text": "לרפואת צופנת בת רונית",
-      "received": "2026-12-13T20:34+02:00",
-      "confirm_error": "Instagram API 400: {\"error\":{\"message\":\"(#10) \\u05d4\\u05d4\\u05d5\\u05d3\\u05e2\\u05d4 \\u05d4\\u05d6\\u05d5 \\u05e0\\u05e9\\u05dc\\u05d7\\u05ea \\u05de\\u05d7\\u05d5\\u05e5 \\u05dc\\u05d7\\u05dc\\u05d5\\u05df \\u05d4\\u05d"
-    }
-  ],
+  "queue": [],
   "done": [
     {
       "id": "m1796584776",
@@ -20,6 +11,18 @@
       "media_id": "18116006861138861",
       "posted": "2026-12-07T13:35+02:00",
       "notify_error": "Instagram API 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AIYx6Q86eZX1xnzzbxX-mhi\"}}"
+    },
+    {
+      "id": "bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQ1NTYwNjUwNTg0ODozNDAyODIzNjY4NDE3MTAzMDEyNDQyNzYyMzExNTA2MjEyODk3Njg6MzMxNTIwMTcwOTI5Mzk3NTU0MzI1MTk5MDc2MDcwNTIyODgZD",
+      "user_id": "1147044884875826",
+      "username": "orel._.avraham",
+      "text": "לרפואת צופנת בת רונית",
+      "received": "2026-12-13T20:34+02:00",
+      "confirm_error": "Instagram API 400: {\"error\":{\"message\":\"(#10) \\u05d4\\u05d4\\u05d5\\u05d3\\u05e2\\u05d4 \\u05d4\\u05d6\\u05d5 \\u05e0\\u05e9\\u05dc\\u05d7\\u05ea \\u05de\\u05d7\\u05d5\\u05e5 \\u05dc\\u05d7\\u05dc\\u05d5\\u05df \\u05d4\\u05d",
+      "chapter": 40,
+      "media_id": "18113886586899452",
+      "posted": "2026-12-14T20:36+02:00",
+      "notify_error": "Instagram API 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AGbbPbPo5bqMeCl0kqeE9M9\"}}"
     }
   ],
   "seen": [
