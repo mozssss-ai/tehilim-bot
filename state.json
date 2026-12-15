@@ -785,6 +785,22 @@
       "secs": 41.53,
       "dedication": "לרפואת צופנת בת רונית",
       "extras": []
+    },
+    {
+      "chapter": 41,
+      "day": "2026-12-15",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-15T13:35+02:00",
+      "media_id": "18124029727772255",
+      "story_id": "17885184132543361",
+      "cta": 0,
+      "hook": 1,
+      "music": "r42_schubert_piano_sonata_no_19_in_c_minor_d",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
