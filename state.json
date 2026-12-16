@@ -801,6 +801,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 42,
+      "day": "2026-12-16",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-16T13:34+02:00",
+      "media_id": "17911012608603258",
+      "story_id": "17913413421656469",
+      "cta": 0,
+      "hook": 1,
+      "music": "r43_bach_cello_suite_no_1_in_g_major_bwv_100",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
