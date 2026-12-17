@@ -823,6 +823,22 @@
         ]
       ],
       "extras_at": "2026-12-16T20:34+02:00"
+    },
+    {
+      "chapter": 43,
+      "day": "2026-12-17",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "21:30",
+      "at": "2026-12-17T21:30+02:00",
+      "media_id": "17921575041488697",
+      "story_id": "18668867743061120",
+      "cta": 0,
+      "hook": 0,
+      "music": "r44_bach_cello_suite_1_prelude_bwv_1007_play",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }

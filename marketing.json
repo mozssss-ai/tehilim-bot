@@ -1,7 +1,7 @@
 {
  "cta": {
   "0": {
-   "n": 9,
+   "n": 10,
    "n_ready": 9,
    "reach": 2291,
    "joins": 0,
@@ -218,6 +218,34 @@
   }
  ],
  "reels": [
+  {
+   "chapter": 43,
+   "day": "2026-12-17",
+   "kind": "cycle",
+   "day_kind": "weekday",
+   "slot": "21:30",
+   "at": "2026-12-17T21:30+02:00",
+   "media_id": "17921575041488697",
+   "story_id": "18668867743061120",
+   "cta": 0,
+   "hook": 0,
+   "music": "r44_bach_cello_suite_1_prelude_bwv_1007_play",
+   "secs": 30.0,
+   "dedication": null,
+   "extras": [],
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "permalink": "https://www.instagram.com/reel/DhD74m9y36W/",
+   "follows": null,
+   "profile_visits": null,
+   "joins": 0
+  },
   {
    "chapter": 42,
    "day": "2026-12-16",
@@ -1416,38 +1444,10 @@
    "profile_visits": null,
    "joins": 0,
    "adj": 143
-  },
-  {
-   "chapter": 3,
-   "day": "2026-11-07",
-   "kind": "cycle",
-   "day_kind": "holy",
-   "slot": null,
-   "at": "2026-11-13T12:40+02:00",
-   "media_id": "18026034575954129",
-   "story_id": "18484796788114760",
-   "cta": 0,
-   "music": "04_dvorak_largo",
-   "secs": 30.0,
-   "dedication": null,
-   "extras": [],
-   "reach": 91,
-   "views": 116,
-   "likes": 4,
-   "comments": 0,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 3711,
-   "permalink": "https://www.instagram.com/reel/DfrcHHgjdEL/",
-   "follows": null,
-   "profile_visits": null,
-   "joins": 0,
-   "adj": 99
   }
  ],
  "totals": {
-  "posted": 48,
+  "posted": 49,
   "tehilim_comments": 3,
   "dms_sent": 3,
   "reach_sum": 9690,
@@ -2214,7 +2214,7 @@
    "shares": 1,
    "total_interactions": 26,
    "ig_reels_avg_watch_time": 8798,
-   "final": false
+   "final": true
   },
   "18043206128852533": {
    "timestamp": "2026-12-04T10:16:46+0000",
@@ -2410,6 +2410,21 @@
    "total_interactions": 20,
    "ig_reels_avg_watch_time": 7905,
    "final": false
+  },
+  "17921575041488697": {
+   "timestamp": "2026-12-17T19:33:08+0000",
+   "permalink": "https://www.instagram.com/reel/DhD74m9y36W/",
+   "caption": "פרק מ\"ג | ז' טבת תשפ\"ז 📖",
+   "likes": 0,
+   "comments": 0,
+   "type": "REELS",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "final": false
   }
  },
  "followers_history": {
@@ -2452,7 +2467,7 @@
  "account": {
   "followers": 700,
   "following": 118,
-  "media_count": 64,
+  "media_count": 65,
   "username": "tehilim_kol_yom",
   "website": "https://chat.whatsapp.com/Eh40Iv0LO9r9ZjLUgxeHQn",
   "day": {
@@ -2552,9 +2567,12 @@
   }
  ],
  "api_errors": [
+  "story 18668867743061120: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_elsks_QIYxjau",
+  "story 18668867743061120 basic: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Az-mAHlsiMzn4M_",
+  "story 18668867743061120 nav: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APp8pk0_HAggeT5",
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-17T18:35+00:00",
+ "refreshed": "2026-12-17T19:35+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -3254,6 +3272,10 @@
    "nav_tap_forward": 14,
    "nav_tap_exit": 7,
    "nav_tap_back": 5
+  },
+  "18668867743061120": {
+   "timestamp": "2026-12-17T19:34:55+0000",
+   "type": "פרק מ\"ג"
   }
  },
  "follow_log": {
