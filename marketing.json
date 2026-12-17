@@ -3,7 +3,7 @@
   "0": {
    "n": 9,
    "n_ready": 9,
-   "reach": 2286,
+   "reach": 2291,
    "joins": 0,
    "shares": 18,
    "join_rate": 0.0,
@@ -78,7 +78,7 @@
    "level": "info",
    "title": "צמיחה בעוקבים",
    "text": "מעקב שבועי אחרי מספר העוקבים.",
-   "evidence": "לפני שבוע 694 → היום 698 (+4)"
+   "evidence": "לפני שבוע 694 → היום 700 (+6)"
   },
   {
    "id": "dedications",
@@ -150,19 +150,19 @@
    "kind": "weekday",
    "slot": "14:30",
    "n": 1,
-   "avg_reach": 138
+   "avg_reach": 137
   },
   {
    "kind": "weekday",
    "slot": "18:30",
    "n": 1,
-   "avg_reach": 831
+   "avg_reach": 828
   },
   {
    "kind": "weekday",
    "slot": "20:30",
    "n": 6,
-   "avg_reach": 288
+   "avg_reach": 287
   }
  ],
  "music_rows": [
@@ -174,17 +174,17 @@
   {
    "track": "r36_satie_gymnopedie_no_1_performed_by_micha",
    "n": 1,
-   "avg_reach": 831
+   "avg_reach": 828
   },
   {
    "track": "r30_robert_schumann_scenes_from_childhood_op",
    "n": 1,
-   "avg_reach": 621
+   "avg_reach": 617
   },
   {
    "track": "r29_robert_schumann_scenes_from_childhood_op",
    "n": 2,
-   "avg_reach": 601
+   "avg_reach": 598
   },
   {
    "track": "r41_schubert_piano_sonata_no_16_in_a_minor_d",
@@ -194,7 +194,7 @@
   {
    "track": "r40_schubert_piano_sonata_no_14_in_a_minor_d",
    "n": 2,
-   "avg_reach": 162
+   "avg_reach": 161
   },
   {
    "track": "r19_klaviersonate_nr_1_op_2_1_ii_adagio",
@@ -239,19 +239,19 @@
     ]
    ],
    "extras_at": "2026-12-16T20:34+02:00",
-   "reach": 143,
-   "views": 190,
+   "reach": 144,
+   "views": 192,
    "likes": 11,
    "comments": 0,
    "saved": 0,
    "shares": 7,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 7923,
+   "ig_reels_avg_watch_time": 7905,
    "permalink": "https://www.instagram.com/reel/DhAgijllH2Y/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 125
+   "adj": 126
   },
   {
    "chapter": 41,
@@ -268,19 +268,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 150,
-   "views": 206,
+   "reach": 151,
+   "views": 207,
    "likes": 9,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 7951,
+   "ig_reels_avg_watch_time": 8007,
    "permalink": "https://www.instagram.com/reel/Dg97yvexq9A/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 137
+   "adj": 138
   },
   {
    "chapter": 40,
@@ -297,14 +297,14 @@
    "secs": 41.53,
    "dedication": "לרפואת צופנת בת רונית",
    "extras": [],
-   "reach": 654,
-   "views": 824,
+   "reach": 657,
+   "views": 826,
    "likes": 27,
    "comments": 2,
    "saved": 2,
    "shares": 7,
    "total_interactions": 39,
-   "ig_reels_avg_watch_time": 11804,
+   "ig_reels_avg_watch_time": 11828,
    "permalink": "https://www.instagram.com/reel/Dg8HF-qTSET/",
    "follows": null,
    "profile_visits": null,
@@ -344,7 +344,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 1,
-   "adj": 155
+   "adj": 154
   },
   {
    "chapter": 38,
@@ -373,7 +373,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 136
+   "adj": 135
   },
   {
    "chapter": 37,
@@ -402,7 +402,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 129
+   "adj": 128
   },
   {
    "chapter": 36,
@@ -431,7 +431,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 138
+   "adj": 137
   },
   {
    "chapter": 35,
@@ -460,7 +460,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 831
+   "adj": 828
   },
   {
    "chapter": 34,
@@ -640,7 +640,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 143
+   "adj": 142
   },
   {
    "chapter": 29,
@@ -669,7 +669,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 621
+   "adj": 617
   },
   {
    "chapter": 28,
@@ -703,7 +703,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 1064
+   "adj": 1060
   },
   {
    "chapter": 27,
@@ -1450,8 +1450,8 @@
   "posted": 48,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 9685,
-  "views_sum": 12360,
+  "reach_sum": 9690,
+  "views_sum": 12365,
   "shares_sum": 181,
   "saves_sum": 28,
   "likes_sum": 589
@@ -2373,12 +2373,12 @@
    "likes": 27,
    "comments": 2,
    "type": "REELS",
-   "reach": 654,
-   "views": 824,
+   "reach": 657,
+   "views": 826,
    "saved": 2,
    "shares": 7,
    "total_interactions": 39,
-   "ig_reels_avg_watch_time": 11804,
+   "ig_reels_avg_watch_time": 11828,
    "final": false
   },
   "18124029727772255": {
@@ -2388,12 +2388,12 @@
    "likes": 9,
    "comments": 0,
    "type": "REELS",
-   "reach": 150,
-   "views": 206,
+   "reach": 151,
+   "views": 207,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 7951,
+   "ig_reels_avg_watch_time": 8007,
    "final": false
   },
   "17911012608603258": {
@@ -2403,12 +2403,12 @@
    "likes": 11,
    "comments": 0,
    "type": "REELS",
-   "reach": 143,
-   "views": 190,
+   "reach": 144,
+   "views": 192,
    "saved": 0,
    "shares": 7,
    "total_interactions": 20,
-   "ig_reels_avg_watch_time": 7923,
+   "ig_reels_avg_watch_time": 7905,
    "final": false
   }
  },
@@ -2447,10 +2447,10 @@
   "2026-12-14": 695,
   "2026-12-15": 696,
   "2026-12-16": 698,
-  "2026-12-17": 698
+  "2026-12-17": 700
  },
  "account": {
-  "followers": 698,
+  "followers": 700,
   "following": 118,
   "media_count": 64,
   "username": "tehilim_kol_yom",
@@ -2462,6 +2462,8 @@
    "accounts_engaged": 14,
    "total_interactions": 21,
    "follows_and_unfollows": null,
+   "follows_and_unfollows:FOLLOWER": 1,
+   "follows_and_unfollows:NON_FOLLOWER": 0,
    "profile_links_taps": 0
   },
   "week": {
@@ -2471,7 +2473,7 @@
    "accounts_engaged": 59,
    "total_interactions": 134,
    "follows_and_unfollows": null,
-   "follows_and_unfollows:FOLLOWER": 8,
+   "follows_and_unfollows:FOLLOWER": 9,
    "follows_and_unfollows:NON_FOLLOWER": 1,
    "profile_links_taps": 0
   },
@@ -2493,7 +2495,7 @@
    "accounts_engaged": 224,
    "total_interactions": 716,
    "follows_and_unfollows": null,
-   "follows_and_unfollows:FOLLOWER": 35,
+   "follows_and_unfollows:FOLLOWER": 36,
    "follows_and_unfollows:NON_FOLLOWER": 9,
    "profile_links_taps": 0
   }
@@ -2526,7 +2528,7 @@
   "2026-12-13": 1,
   "2026-12-14": 1,
   "2026-12-15": 2,
-  "2026-12-16": 0,
+  "2026-12-16": 1,
   "2026-12-17": 0
  },
  "recent_comments": [
@@ -2552,17 +2554,17 @@
  "api_errors": [
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-17T14:38+00:00",
+ "refreshed": "2026-12-17T18:35+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
    "n": 22,
-   "avg_reach": 298
+   "avg_reach": 297
   },
   {
    "style": "כלי קשת",
    "n": 1,
-   "avg_reach": 125
+   "avg_reach": 126
   }
  ],
  "fair_count": 23,
@@ -3454,7 +3456,7 @@
    "followers": 696
   },
   "2026-12-16": {
-   "follows": 0,
+   "follows": 1,
    "unfollows": 0,
    "profile_views": 17,
    "followers": 698
@@ -3496,7 +3498,7 @@
   "1": {
    "n": 23,
    "watch": 0.247,
-   "avg_reach": 298
+   "avg_reach": 297
   }
  }
 }
