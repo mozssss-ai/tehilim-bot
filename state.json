@@ -839,6 +839,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 44,
+      "day": "2026-12-18",
+      "kind": "cycle",
+      "day_kind": "erev",
+      "slot": "12:00",
+      "at": "2026-12-18T13:34+02:00",
+      "media_id": "18182275564445298",
+      "story_id": "18107023256644888",
+      "cta": 0,
+      "hook": 0,
+      "music": "r45_bach_partita_for_violin_no_3_in_e_major_",
+      "secs": 45.019999999999996,
+      "dedication": null,
+      "extras": []
     }
   ]
 }

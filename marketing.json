@@ -1,13 +1,13 @@
 {
  "cta": {
   "0": {
-   "n": 10,
+   "n": 11,
    "n_ready": 10,
-   "reach": 2382,
+   "reach": 2392,
    "joins": 0,
    "shares": 18,
    "join_rate": 0.0,
-   "score": 0.0076,
+   "score": 0.0075,
    "text": "רוצים לקבל את הפרק כל יום בוואטסאפ?\nכתבו \"תהילים\" בתגובה ונשלח לכם קישור בפרטי 💬"
   },
   "1": {
@@ -168,7 +168,7 @@
    "kind": "weekday",
    "slot": "21:30",
    "n": 1,
-   "avg_reach": 85
+   "avg_reach": 93
   }
  ],
  "music_rows": [
@@ -200,7 +200,7 @@
   {
    "track": "r40_schubert_piano_sonata_no_14_in_a_minor_d",
    "n": 2,
-   "avg_reach": 162
+   "avg_reach": 161
   },
   {
    "track": "r19_klaviersonate_nr_1_op_2_1_ii_adagio",
@@ -225,6 +225,34 @@
  ],
  "reels": [
   {
+   "chapter": 44,
+   "day": "2026-12-18",
+   "kind": "cycle",
+   "day_kind": "erev",
+   "slot": "12:00",
+   "at": "2026-12-18T13:34+02:00",
+   "media_id": "18182275564445298",
+   "story_id": "18107023256644888",
+   "cta": 0,
+   "hook": 0,
+   "music": "r45_bach_partita_for_violin_no_3_in_e_major_",
+   "secs": 45.019999999999996,
+   "dedication": null,
+   "extras": [],
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "permalink": "https://www.instagram.com/reel/DhFqO1yMAjB/",
+   "follows": null,
+   "profile_visits": null,
+   "joins": 0
+  },
+  {
    "chapter": 43,
    "day": "2026-12-17",
    "kind": "cycle",
@@ -239,19 +267,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 88,
-   "views": 111,
+   "reach": 97,
+   "views": 124,
    "likes": 6,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 5653,
+   "ig_reels_avg_watch_time": 5208,
    "permalink": "https://www.instagram.com/reel/DhD74m9y36W/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 85
+   "adj": 93
   },
   {
    "chapter": 42,
@@ -274,19 +302,19 @@
     ]
    ],
    "extras_at": "2026-12-16T20:34+02:00",
-   "reach": 147,
-   "views": 199,
-   "likes": 12,
+   "reach": 148,
+   "views": 201,
+   "likes": 13,
    "comments": 0,
    "saved": 0,
    "shares": 7,
-   "total_interactions": 22,
-   "ig_reels_avg_watch_time": 7793,
+   "total_interactions": 23,
+   "ig_reels_avg_watch_time": 7853,
    "permalink": "https://www.instagram.com/reel/DhAgijllH2Y/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 134
+   "adj": 135
   },
   {
    "chapter": 41,
@@ -530,7 +558,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 139
+   "adj": 138
   },
   {
    "chapter": 33,
@@ -565,7 +593,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 167
+   "adj": 166
   },
   {
    "chapter": 32,
@@ -1423,45 +1451,17 @@
    "profile_visits": null,
    "joins": 0,
    "adj": 67
-  },
-  {
-   "chapter": 4,
-   "day": "2026-11-08",
-   "kind": "cycle",
-   "day_kind": "weekday",
-   "slot": null,
-   "at": "2026-11-14T18:49+02:00",
-   "media_id": "17917495650556853",
-   "story_id": "18060643322656503",
-   "cta": 0,
-   "music": "05_brahms_lullaby",
-   "secs": 30.0,
-   "dedication": null,
-   "extras": [],
-   "reach": 132,
-   "views": 166,
-   "likes": 9,
-   "comments": 1,
-   "saved": 0,
-   "shares": 0,
-   "total_interactions": 10,
-   "ig_reels_avg_watch_time": 4306,
-   "permalink": "https://www.instagram.com/reel/DfurTOris1j/",
-   "follows": null,
-   "profile_visits": null,
-   "joins": 0,
-   "adj": 144
   }
  ],
  "totals": {
-  "posted": 49,
+  "posted": 50,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 9782,
-  "views_sum": 12486,
+  "reach_sum": 9792,
+  "views_sum": 12501,
   "shares_sum": 181,
   "saves_sum": 28,
-  "likes_sum": 596
+  "likes_sum": 597
  },
  "media_cache": {
   "18099156383133995": {
@@ -2236,7 +2236,7 @@
    "shares": 0,
    "total_interactions": 10,
    "ig_reels_avg_watch_time": 5021,
-   "final": false
+   "final": true
   },
   "18124976822080914": {
    "timestamp": "2026-12-05T18:36:49+0000",
@@ -2407,15 +2407,15 @@
    "timestamp": "2026-12-16T11:35:29+0000",
    "permalink": "https://www.instagram.com/reel/DhAgijllH2Y/",
    "caption": "פרק מ\"ב | ו' טבת תשפ\"ז 📖",
-   "likes": 12,
+   "likes": 13,
    "comments": 0,
    "type": "REELS",
-   "reach": 147,
-   "views": 199,
+   "reach": 148,
+   "views": 201,
    "saved": 0,
    "shares": 7,
-   "total_interactions": 22,
-   "ig_reels_avg_watch_time": 7793,
+   "total_interactions": 23,
+   "ig_reels_avg_watch_time": 7853,
    "final": false
   },
   "17921575041488697": {
@@ -2425,12 +2425,27 @@
    "likes": 6,
    "comments": 0,
    "type": "REELS",
-   "reach": 88,
-   "views": 111,
+   "reach": 97,
+   "views": 124,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 5653,
+   "ig_reels_avg_watch_time": 5208,
+   "final": false
+  },
+  "18182275564445298": {
+   "timestamp": "2026-12-18T11:37:41+0000",
+   "permalink": "https://www.instagram.com/reel/DhFqO1yMAjB/",
+   "caption": "פרק מ\"ד | ח' טבת תשפ\"ז 📖",
+   "likes": 0,
+   "comments": 0,
+   "type": "REELS",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
    "final": false
   }
  },
@@ -2475,7 +2490,7 @@
  "account": {
   "followers": 700,
   "following": 118,
-  "media_count": 65,
+  "media_count": 66,
   "username": "tehilim_kol_yom",
   "website": "https://chat.whatsapp.com/Eh40Iv0LO9r9ZjLUgxeHQn",
   "day": {
@@ -2573,9 +2588,12 @@
   }
  ],
  "api_errors": [
+  "story 18107023256644888: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ag9LYDP9QMRPQa6",
+  "story 18107023256644888 basic: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABXUPN3nF02F4zp",
+  "story 18107023256644888 nav: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A67jODAdC_rqvZY",
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-18T08:49+00:00",
+ "refreshed": "2026-12-18T11:40+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2585,18 +2603,12 @@
   {
    "style": "כלי קשת",
    "n": 2,
-   "avg_reach": 110
+   "avg_reach": 114
   }
  ],
  "fair_count": 24,
  "no_media_follows": true,
  "story_cache": {
-  "18023947982954355": {
-   "timestamp": "2026-11-13T05:08:26+0000",
-   "type": "פרק ב'",
-   "reach": 84,
-   "replies": 0
-  },
   "18484796788114760": {
    "timestamp": "2026-11-13T10:42:11+0000",
    "type": "פרק ג'",
@@ -3279,13 +3291,17 @@
   "18668867743061120": {
    "timestamp": "2026-12-17T19:34:55+0000",
    "type": "פרק מ\"ג",
-   "reach": 21,
+   "reach": 22,
    "replies": 0,
-   "views": 25,
+   "views": 26,
    "shares": 0,
-   "total_interactions": 0,
-   "nav_tap_forward": 15,
+   "total_interactions": 1,
+   "nav_tap_forward": 16,
    "nav_swipe_forward": 7
+  },
+  "18107023256644888": {
+   "timestamp": "2026-12-18T11:39:24+0000",
+   "type": "פרק מ\"ד"
   }
  },
  "follow_log": {
@@ -3530,8 +3546,8 @@
  "hook": {
   "0": {
    "n": 8,
-   "watch": 0.138,
-   "avg_reach": 102
+   "watch": 0.136,
+   "avg_reach": 103
   },
   "1": {
    "n": 23,
