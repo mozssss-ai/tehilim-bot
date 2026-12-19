@@ -3,7 +3,7 @@
   "0": {
    "n": 11,
    "n_ready": 11,
-   "reach": 2462,
+   "reach": 2468,
    "joins": 0,
    "shares": 18,
    "join_rate": 0.0,
@@ -71,7 +71,7 @@
    "level": "mid",
    "title": "סגנון \"פסנתר\" מוביל",
    "text": "הבוט כבר בוחר ממנו ברוב הפרקים. אם תרצה, אכין עוד מנגינות בסגנון הזה (רק באישורך) כדי לגוון בלי לאבד את מה שעובד.",
-   "evidence": "פסנתר: 298 (22) · כלי קשת: 98 (3)"
+   "evidence": "פסנתר: 298 (22) · כלי קשת: 99 (3)"
   },
   {
    "id": "watch-ok",
@@ -139,7 +139,7 @@
    "kind": "erev",
    "slot": "12:00",
    "n": 4,
-   "avg_reach": 102
+   "avg_reach": 103
   },
   {
    "kind": "erev",
@@ -246,19 +246,19 @@
    "secs": 45.019999999999996,
    "dedication": null,
    "extras": [],
-   "reach": 49,
-   "views": 67,
+   "reach": 55,
+   "views": 74,
    "likes": 2,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6586,
+   "ig_reels_avg_watch_time": 6069,
    "permalink": "https://www.instagram.com/reel/DhFqO1yMAjB/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 46
+   "adj": 52
   },
   {
    "chapter": 43,
@@ -1465,8 +1465,8 @@
   "posted": 50,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 9862,
-  "views_sum": 12588,
+  "reach_sum": 9868,
+  "views_sum": 12595,
   "shares_sum": 181,
   "saves_sum": 28,
   "likes_sum": 600
@@ -2448,12 +2448,12 @@
    "likes": 2,
    "comments": 0,
    "type": "REELS",
-   "reach": 49,
-   "views": 67,
+   "reach": 55,
+   "views": 74,
    "saved": 0,
    "shares": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6586,
+   "ig_reels_avg_watch_time": 6069,
    "final": false
   }
  },
@@ -2546,7 +2546,6 @@
   }
  },
  "daily_new_followers": {
-  "2026-11-20": 1,
   "2026-11-21": 1,
   "2026-11-22": 1,
   "2026-11-23": 1,
@@ -2574,7 +2573,8 @@
   "2026-12-15": 2,
   "2026-12-16": 1,
   "2026-12-17": 3,
-  "2026-12-18": 0
+  "2026-12-18": 0,
+  "2026-12-19": 0
  },
  "recent_comments": [
   {
@@ -2599,7 +2599,7 @@
  "api_errors": [
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-19T05:08+00:00",
+ "refreshed": "2026-12-19T10:46+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2609,7 +2609,7 @@
   {
    "style": "כלי קשת",
    "n": 3,
-   "avg_reach": 99
+   "avg_reach": 101
   }
  ],
  "fair_count": 25,
@@ -3567,8 +3567,8 @@
  "hook": {
   "0": {
    "n": 9,
-   "watch": 0.134,
-   "avg_reach": 98
+   "watch": 0.133,
+   "avg_reach": 99
   },
   "1": {
    "n": 23,
