@@ -855,6 +855,22 @@
       "secs": 45.019999999999996,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 45,
+      "day": "2026-12-19",
+      "kind": "cycle",
+      "day_kind": "holy",
+      "slot": null,
+      "at": "2026-12-19T18:21+02:00",
+      "media_id": "18590383120076155",
+      "story_id": "18458619079130229",
+      "cta": 0,
+      "hook": 0,
+      "music": "r04_chopin_nocturne_no_10_in_a_flat_major_op",
+      "secs": 36.28,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
