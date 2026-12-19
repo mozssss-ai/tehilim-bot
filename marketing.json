@@ -3,11 +3,11 @@
   "0": {
    "n": 12,
    "n_ready": 12,
-   "reach": 2505,
+   "reach": 2520,
    "joins": 0,
-   "shares": 18,
+   "shares": 30,
    "join_rate": 0.0,
-   "score": 0.0072,
+   "score": 0.0119,
    "text": "רוצים לקבל את הפרק כל יום בוואטסאפ?\nכתבו \"תהילים\" בתגובה ונשלח לכם קישור בפרטי 💬"
   },
   "1": {
@@ -71,28 +71,28 @@
    "level": "mid",
    "title": "סגנון \"פסנתר\" מוביל",
    "text": "הבוט כבר בוחר ממנו ברוב הפרקים. אם תרצה, אכין עוד מנגינות בסגנון הזה (רק באישורך) כדי לגוון בלי לאבד את מה שעובד.",
-   "evidence": "פסנתר: 298 (22) · כלי קשת: 103 (3)"
+   "evidence": "פסנתר: 300 (22) · כלי קשת: 104 (3)"
   },
   {
    "id": "watch-ok",
    "level": "info",
    "title": "צופים בחלק גדול מהריל",
    "text": "אורך הריילס מתאים לקהל.",
-   "evidence": "זמן צפייה ממוצע 6.7 שנ' מתוך 34 שנ' (20%)"
+   "evidence": "זמן צפייה ממוצע 8.1 שנ' מתוך 34 שנ' (24%)"
   },
   {
    "id": "followers-trend",
    "level": "info",
    "title": "צמיחה בעוקבים",
    "text": "מעקב שבועי אחרי מספר העוקבים.",
-   "evidence": "לפני שבוע 694 → היום 701 (+7)"
+   "evidence": "לפני שבוע 695 → היום 701 (+6)"
   },
   {
    "id": "dedications",
    "level": "info",
    "title": "הקדשות מהצופים",
    "text": "ההקדשות יוצרות קשר אישי עם העמוד – מי שהקדיש נוטה לשתף.",
-   "evidence": "2 פרקים הוקדשו, 0 בתור · שיתופים לכל 100 חשיפות: מוקדש 0.8, רגיל 4.0"
+   "evidence": "2 פרקים הוקדשו, 0 בתור · שיתופים לכל 100 חשיפות: מוקדש 0.8, רגיל 4.4"
   },
   {
    "id": "idea-collab",
@@ -120,13 +120,13 @@
   },
   {
    "title": "האם ריילס קצרים נצפים עד הסוף יותר",
-   "status": "testing",
-   "text": "בממוצע צופים ב-20% מהריל. ריילס קצרים (עד 45 שנ'): 20%, ארוכים: 18%."
+   "status": "validated",
+   "text": "בממוצע צופים ב-24% מהריל. ריילס קצרים (עד 45 שנ'): 24%, ארוכים: 18%."
   },
   {
    "title": "איזה פתיח מחזיק צופים יותר זמן",
    "status": "validated",
-   "text": "פתיחה מיידית בפרק: צופים ב-25% מהריל, מול 14% בפתיח הלוגו. הבוט משתמש בו ברוב הימים וממשיך לבדוק."
+   "text": "פתיח הלוגו: צופים ב-33% מהריל, מול 25% בפתיחה מיידית בפרק. הבוט משתמש בו ברוב הימים וממשיך לבדוק."
   },
   {
    "title": "איזה סגנון מוזיקה עובד הכי טוב",
@@ -139,7 +139,7 @@
    "kind": "erev",
    "slot": "12:00",
    "n": 4,
-   "avg_reach": 104
+   "avg_reach": 105
   },
   {
    "kind": "erev",
@@ -175,7 +175,7 @@
    "kind": "weekday",
    "slot": "21:30",
    "n": 1,
-   "avg_reach": 113
+   "avg_reach": 114
   }
  ],
  "music_rows": [
@@ -246,19 +246,19 @@
    "secs": 36.28,
    "dedication": null,
    "extras": [],
-   "reach": 29,
-   "views": 55,
-   "likes": 4,
+   "reach": 40,
+   "views": 68,
+   "likes": 5,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8063,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 77091,
    "permalink": "https://www.instagram.com/reel/DhIv912Baob/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 28
+   "adj": 38
   },
   {
    "chapter": 44,
@@ -275,19 +275,19 @@
    "secs": 45.019999999999996,
    "dedication": null,
    "extras": [],
-   "reach": 60,
-   "views": 85,
+   "reach": 63,
+   "views": 87,
    "likes": 4,
    "comments": 0,
    "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 5635,
+   "shares": 12,
+   "total_interactions": 16,
+   "ig_reels_avg_watch_time": 5512,
    "permalink": "https://www.instagram.com/reel/DhFqO1yMAjB/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 57
+   "adj": 60
   },
   {
    "chapter": 43,
@@ -304,19 +304,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 117,
-   "views": 144,
-   "likes": 8,
+   "reach": 118,
+   "views": 146,
+   "likes": 9,
    "comments": 0,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 8,
-   "ig_reels_avg_watch_time": 4453,
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 4593,
    "permalink": "https://www.instagram.com/reel/DhD74m9y36W/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 113
+   "adj": 114
   },
   {
    "chapter": 42,
@@ -1466,11 +1466,11 @@
   "posted": 51,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 9905,
-  "views_sum": 12664,
-  "shares_sum": 181,
+  "reach_sum": 9920,
+  "views_sum": 12681,
+  "shares_sum": 193,
   "saves_sum": 28,
-  "likes_sum": 608
+  "likes_sum": 610
  },
  "media_cache": {
   "18099156383133995": {
@@ -2431,15 +2431,15 @@
    "timestamp": "2026-12-17T19:33:08+0000",
    "permalink": "https://www.instagram.com/reel/DhD74m9y36W/",
    "caption": "פרק מ\"ג | ז' טבת תשפ\"ז 📖",
-   "likes": 8,
+   "likes": 9,
    "comments": 0,
    "type": "REELS",
-   "reach": 117,
-   "views": 144,
+   "reach": 118,
+   "views": 146,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 8,
-   "ig_reels_avg_watch_time": 4453,
+   "total_interactions": 9,
+   "ig_reels_avg_watch_time": 4593,
    "final": false
   },
   "18182275564445298": {
@@ -2449,27 +2449,27 @@
    "likes": 4,
    "comments": 0,
    "type": "REELS",
-   "reach": 60,
-   "views": 85,
+   "reach": 63,
+   "views": 87,
    "saved": 0,
-   "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 5635,
+   "shares": 12,
+   "total_interactions": 16,
+   "ig_reels_avg_watch_time": 5512,
    "final": false
   },
   "18590383120076155": {
    "timestamp": "2026-12-19T16:24:32+0000",
    "permalink": "https://www.instagram.com/reel/DhIv912Baob/",
    "caption": "פרק מ\"ה | ט' טבת תשפ\"ז 📖",
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
    "type": "REELS",
-   "reach": 29,
-   "views": 55,
+   "reach": 40,
+   "views": 68,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8063,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 77091,
    "final": false
   }
  },
@@ -2510,7 +2510,8 @@
   "2026-12-16": 698,
   "2026-12-17": 700,
   "2026-12-18": 701,
-  "2026-12-19": 701
+  "2026-12-19": 701,
+  "2026-12-20": 701
  },
  "account": {
   "followers": 701,
@@ -2611,7 +2612,7 @@
  "api_errors": [
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-19T19:50+00:00",
+ "refreshed": "2026-12-19T23:00+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2621,7 +2622,7 @@
   {
    "style": "כלי קשת",
    "n": 3,
-   "avg_reach": 104
+   "avg_reach": 106
   }
  ],
  "fair_count": 25,
@@ -3327,14 +3328,14 @@
   "18458619079130229": {
    "timestamp": "2026-12-19T16:26:42+0000",
    "type": "פרק מ\"ה",
-   "reach": 13,
+   "reach": 20,
    "replies": 0,
-   "views": 14,
+   "views": 24,
    "shares": 0,
-   "total_interactions": 0,
-   "nav_tap_exit": 1,
-   "nav_swipe_forward": 4,
-   "nav_tap_forward": 8
+   "total_interactions": 1,
+   "nav_tap_exit": 2,
+   "nav_swipe_forward": 6,
+   "nav_tap_forward": 12
   }
  },
  "follow_log": {
@@ -3553,10 +3554,16 @@
    "unfollows": 0,
    "profile_views": 2,
    "followers": 701
+  },
+  "2026-12-19": {
+   "follows": 1,
+   "unfollows": 0,
+   "profile_views": 2,
+   "followers": 701
   }
  },
  "demographics": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "city": {
    "Ashqelon, Southern District": 40,
    "Petah Tikva, Central District": 28,
@@ -3585,8 +3592,8 @@
  "hook": {
   "0": {
    "n": 10,
-   "watch": 0.141,
-   "avg_reach": 93
+   "watch": 0.331,
+   "avg_reach": 94
   },
   "1": {
    "n": 23,
@@ -3594,6 +3601,6 @@
    "avg_reach": 301
   }
  },
- "hook_best": 1,
+ "hook_best": 0,
  "music_best_style": "פסנתר"
 }
