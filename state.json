@@ -886,7 +886,13 @@
       "music": "r47_camille_saint_saens_suite_algerienne_iii",
       "secs": 30.0,
       "dedication": null,
-      "extras": []
+      "extras": [
+        [
+          "invite_story",
+          "18017503736767410"
+        ]
+      ],
+      "extras_at": "2026-12-20T16:31+02:00"
     }
   ]
 }
