@@ -460,10 +460,11 @@ def analyse(m, state, replied):
     # 3ב. פתיח (A/B): לוגו מול פתיחה מיידית בפרק – כמה אחוז מהריל אנשים רואים
     hk = {}
     for i in (0, 1):
-        ws = [r["ig_reels_avg_watch_time"] / 1000 / r["secs"] for r in recent_ready
+        # צפייה ממוצעת ארוכה מהריל עצמו = צופה בודד בלופ; מגבילים ל-100% ומשווים לפי חציון
+        ws = [min(1, r["ig_reels_avg_watch_time"] / 1000 / r["secs"]) for r in recent_ready
               if r.get("hook") == i and r.get("secs") and r.get("ig_reels_avg_watch_time")]
         rs = [r["adj"] for r in recent_ready if r.get("hook") == i]
-        hk[str(i)] = {"n": len(ws), "watch": round(statistics.mean(ws), 3) if ws else 0,
+        hk[str(i)] = {"n": len(ws), "watch": round(statistics.median(ws), 3) if ws else 0,
                       "avg_reach": round(statistics.mean(rs)) if rs else 0}
     m["hook"] = hk
     if cfg.get("hook_test", {}).get("enabled"):

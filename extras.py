@@ -98,6 +98,7 @@ def finish_dedication(ded: dict, unit: dict, media_id: str, token: str):
     rec = {**ded, "chapter": unit["chapter"], "media_id": media_id,
            "posted": dt.datetime.now(bot.TZ).isoformat(timespec="minutes")}
     try:
+        bot.connect(token)  # bot.py רץ כ-__main__, ולכן העותק של bot כאן עוד לא יודע מול איזה שרת לפנות
         link = bot.ig_request("GET", f"{bot.GRAPH}/{media_id}",
                               params={"fields": "permalink", "access_token": token}).get("permalink", "")
         icon = "🕯️" if re.search(r"נשמת|לעילוי|ז\"ל|זצ\"ל", ded["text"]) else "🙏"
