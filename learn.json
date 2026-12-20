@@ -133,27 +133,62 @@
       "reach": 126,
       "slot": "12:00",
       "day_kind": "erev"
+    },
+    "18041919002892668": {
+      "reach": 163,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "18113886586899452": {
+      "reach": 657,
+      "slot": "20:30",
+      "day_kind": "weekday"
+    },
+    "18124029727772255": {
+      "reach": 154,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "17911012608603258": {
+      "reach": 152,
+      "slot": "13:30",
+      "day_kind": "weekday"
+    },
+    "17921575041488697": {
+      "reach": 120,
+      "slot": "21:30",
+      "day_kind": "weekday"
+    },
+    "18182275564445298": {
+      "reach": 67,
+      "slot": "12:00",
+      "day_kind": "erev"
     }
   },
   "report": {
     "weekday": {
       "20:30": {
-        "avg_reach": 199,
-        "reels": 6,
+        "avg_reach": 255,
+        "reels": 7,
         "followers_online": 255
       },
       "13:30": {
-        "avg_reach": 386,
-        "reels": 8,
+        "avg_reach": 320,
+        "reels": 11,
         "followers_online": 241
       },
       "18:30": {
-        "avg_reach": 854,
+        "avg_reach": 851,
         "reels": 1,
         "followers_online": 262
       },
       "14:30": {
-        "avg_reach": 136,
+        "avg_reach": 134,
+        "reels": 1,
+        "followers_online": 248
+      },
+      "21:30": {
+        "avg_reach": 108,
         "reels": 1,
         "followers_online": 248
       }
@@ -165,14 +200,14 @@
         "followers_online": 241
       },
       "12:00": {
-        "avg_reach": 110,
-        "reels": 3,
+        "avg_reach": 97,
+        "reels": 4,
         "followers_online": 241
       }
     }
   },
-  "updated": "2026-12-13T22:22+00:00",
-  "online_raw": "{\"data\":[{\"id\":\"17841455606505848/insights/online_followers/lifetime\",\"name\":\"online_followers\",\"period\":\"lifetime\",\"values\":[{\"value\":{\"0\":99,\"1\":108,\"2\":117,\"3\":111,\"4\":111,\"5\":106,\"6\":119,\"7\":280,\"8\":321,\"9\":300,\"10\":294,\"11\":303,\"12\":275,\"13\":258,\"14\":204,\"15\":162,\"16\":112,\"17\":70,\"18\":55,\"19\":73,\"20\":120,\"21\":192,\"22\":206,\"23\":236},\"end_time\":\"2026-12-12T08:00:00+0000\"},{\"value\":{},\"end_time\"",
+  "updated": "2026-12-20T12:56+00:00",
+  "online_raw": "{\"data\":[{\"id\":\"17841455606505848/insights/online_followers/lifetime\",\"name\":\"online_followers\",\"period\":\"lifetime\",\"values\":[{\"value\":{},\"end_time\":\"2026-12-19T08:00:00+0000\"},{\"value\":{},\"end_time\":\"2026-12-20T08:00:00+0000\"}],\"title\":\"עוקבים ברשת\",\"description\":\"מספר העוקבים הכולל של פרופיל זה שהיו מחוברים בפרק הזמן שצויין\"}],\"paging\":{\"previous\":\"https://graph.facebook.com/v27.0/17841455606505",
   "online_source": "manual",
   "online_followers_api": {
     "0": 128,
