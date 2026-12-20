@@ -871,6 +871,22 @@
       "secs": 36.28,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 46,
+      "day": "2026-12-20",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-20T13:34+02:00",
+      "media_id": "18114086093221399",
+      "story_id": "18123624503060597",
+      "cta": 0,
+      "hook": 1,
+      "music": "r47_camille_saint_saens_suite_algerienne_iii",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
