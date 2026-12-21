@@ -1,13 +1,6 @@
 {
   "queue": [
     {
-      "id": "m1797838504",
-      "user_id": null,
-      "username": "ידני",
-      "text": "לעילוי נשמת משה בן אברהם",
-      "received": "2026-12-21T09:35+02:00"
-    },
-    {
       "id": "bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQ1NTYwNjUwNTg0ODozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4OTUzNTgyNDM0NjkyODk6MzMxNjQyNzg3Mjg5ODA3MDEyMzYyNDU4MzQxMjQ3NTQ5NDQZD",
       "user_id": "1043857168026697",
       "username": "tuval_turgeman",
@@ -39,6 +32,17 @@
       "media_id": "18113886586899452",
       "posted": "2026-12-14T20:36+02:00",
       "notify_error": "Instagram API 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AGbbPbPo5bqMeCl0kqeE9M9\"}}"
+    },
+    {
+      "id": "m1797838504",
+      "user_id": null,
+      "username": "ידני",
+      "text": "לעילוי נשמת משה בן אברהם",
+      "received": "2026-12-21T09:35+02:00",
+      "chapter": 47,
+      "media_id": "18118266812233713",
+      "posted": "2026-12-21T13:37+02:00",
+      "notify_error": "Instagram API 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A1mUh5ZV_v-RnhPTAhoqzpD\"}}"
     }
   ],
   "seen": [

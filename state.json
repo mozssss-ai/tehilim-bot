@@ -893,6 +893,22 @@
         ]
       ],
       "extras_at": "2026-12-20T16:31+02:00"
+    },
+    {
+      "chapter": 47,
+      "day": "2026-12-21",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-21T13:35+02:00",
+      "media_id": "18118266812233713",
+      "story_id": "18050134571835806",
+      "cta": 3,
+      "hook": 0,
+      "music": "r06_chopin_prelude_op_28_n_23_giorgi_latsabi",
+      "secs": 30.0,
+      "dedication": "לעילוי נשמת משה בן אברהם",
+      "extras": []
     }
   ]
 }
