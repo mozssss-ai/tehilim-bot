@@ -909,6 +909,22 @@
       "secs": 30.0,
       "dedication": "לעילוי נשמת משה בן אברהם",
       "extras": []
+    },
+    {
+      "chapter": 48,
+      "day": "2026-12-22",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "20:30",
+      "at": "2026-12-22T20:34+02:00",
+      "media_id": "18214990969369349",
+      "story_id": "17901518238420969",
+      "cta": 2,
+      "hook": 1,
+      "music": "r07_clair_de_lune_by_claude_debussy_1905_pia",
+      "secs": 30.0,
+      "dedication": "לרפואת איתן בן הודיה",
+      "extras": []
     }
   ]
 }

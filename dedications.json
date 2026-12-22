@@ -1,14 +1,5 @@
 {
-  "queue": [
-    {
-      "id": "bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQ1NTYwNjUwNTg0ODozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4OTUzNTgyNDM0NjkyODk6MzMxNjQyNzg3Mjg5ODA3MDEyMzYyNDU4MzQxMjQ3NTQ5NDQZD",
-      "user_id": "1043857168026697",
-      "username": "tuval_turgeman",
-      "text": "לרפואת איתן בן הודיה",
-      "received": "2026-12-21T09:55+02:00",
-      "confirm_error": "Instagram API 400: {\"error\":{\"message\":\"(#10) \\u05d4\\u05d4\\u05d5\\u05d3\\u05e2\\u05d4 \\u05d4\\u05d6\\u05d5 \\u05e0\\u05e9\\u05dc\\u05d7\\u05ea \\u05de\\u05d7\\u05d5\\u05e5 \\u05dc\\u05d7\\u05dc\\u05d5\\u05df \\u05d4\\u05d"
-    }
-  ],
+  "queue": [],
   "done": [
     {
       "id": "m1796584776",
@@ -43,6 +34,18 @@
       "media_id": "18118266812233713",
       "posted": "2026-12-21T13:37+02:00",
       "notify_error": "Instagram API 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A1mUh5ZV_v-RnhPTAhoqzpD\"}}"
+    },
+    {
+      "id": "bmV3X2lnX2RtX2l0ZAW06MTpJR01lc3NhZA2VJRDoxNzg0MTQ1NTYwNjUwNTg0ODozNDAyODIzNjY4NDE3MTAzMDEyNDQyNTk4OTUzNTgyNDM0NjkyODk6MzMxNjQyNzg3Mjg5ODA3MDEyMzYyNDU4MzQxMjQ3NTQ5NDQZD",
+      "user_id": "1043857168026697",
+      "username": "tuval_turgeman",
+      "text": "לרפואת איתן בן הודיה",
+      "received": "2026-12-21T09:55+02:00",
+      "confirm_error": "Instagram API 400: {\"error\":{\"message\":\"(#10) \\u05d4\\u05d4\\u05d5\\u05d3\\u05e2\\u05d4 \\u05d4\\u05d6\\u05d5 \\u05e0\\u05e9\\u05dc\\u05d7\\u05ea \\u05de\\u05d7\\u05d5\\u05e5 \\u05dc\\u05d7\\u05dc\\u05d5\\u05df \\u05d4\\u05d",
+      "chapter": 48,
+      "media_id": "18214990969369349",
+      "posted": "2026-12-22T20:37+02:00",
+      "notify_error": "Instagram API 400: {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AV4DkZIdQrFOhdfTrd-JFqR\"}}"
     }
   ],
   "seen": [
