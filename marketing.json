@@ -3,7 +3,7 @@
   "0": {
    "n": 13,
    "n_ready": 13,
-   "reach": 3245,
+   "reach": 3250,
    "joins": 0,
    "shares": 35,
    "join_rate": 0.0,
@@ -33,7 +33,7 @@
   "3": {
    "n": 5,
    "n_ready": 5,
-   "reach": 1486,
+   "reach": 1488,
    "joins": 0,
    "shares": 3,
    "join_rate": 0.0,
@@ -106,7 +106,7 @@
   {
    "title": "השעה הכי טובה להעלאה – ימי חול",
    "status": "validated",
-   "text": "בימי חול השעה 13:30 מביאה בממוצע 342 חשיפות – 16% יותר משאר השעות. הבוט מעלה בה."
+   "text": "בימי חול השעה 13:30 מביאה בממוצע 343 חשיפות – 16% יותר משאר השעות. הבוט מעלה בה."
   },
   {
    "title": "השעה הכי טובה להעלאה – ערב שבת/חג",
@@ -151,7 +151,7 @@
    "kind": "weekday",
    "slot": "13:30",
    "n": 13,
-   "avg_reach": 342
+   "avg_reach": 343
   },
   {
    "kind": "weekday",
@@ -175,7 +175,7 @@
    "kind": "weekday",
    "slot": "21:30",
    "n": 1,
-   "avg_reach": 123
+   "avg_reach": 124
   }
  ],
  "music_rows": [
@@ -192,7 +192,7 @@
   {
    "track": "r47_camille_saint_saens_suite_algerienne_iii",
    "n": 1,
-   "avg_reach": 641
+   "avg_reach": 643
   },
   {
    "track": "r30_robert_schumann_scenes_from_childhood_op",
@@ -246,19 +246,19 @@
    "secs": 30.0,
    "dedication": "לעילוי נשמת משה בן אברהם",
    "extras": [],
-   "reach": 135,
-   "views": 193,
+   "reach": 137,
+   "views": 195,
    "likes": 10,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 6067,
+   "ig_reels_avg_watch_time": 6169,
    "permalink": "https://www.instagram.com/reel/DhNYsscBIpK/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 135
+   "adj": 137
   },
   {
    "chapter": 46,
@@ -281,7 +281,7 @@
     ]
    ],
    "extras_at": "2026-12-20T16:31+02:00",
-   "reach": 665,
+   "reach": 667,
    "views": 801,
    "likes": 32,
    "comments": 4,
@@ -293,7 +293,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 641
+   "adj": 643
   },
   {
    "chapter": 45,
@@ -310,19 +310,19 @@
    "secs": 36.28,
    "dedication": null,
    "extras": [],
-   "reach": 62,
-   "views": 95,
+   "reach": 63,
+   "views": 97,
    "likes": 8,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 49887,
+   "ig_reels_avg_watch_time": 49126,
    "permalink": "https://www.instagram.com/reel/DhIv912Baob/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 58
+   "adj": 59
   },
   {
    "chapter": 44,
@@ -339,7 +339,7 @@
    "secs": 45.019999999999996,
    "dedication": null,
    "extras": [],
-   "reach": 74,
+   "reach": 75,
    "views": 97,
    "likes": 5,
    "comments": 0,
@@ -351,7 +351,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 69
+   "adj": 70
   },
   {
    "chapter": 43,
@@ -368,19 +368,19 @@
    "secs": 30.0,
    "dedication": null,
    "extras": [],
-   "reach": 128,
-   "views": 158,
+   "reach": 129,
+   "views": 159,
    "likes": 11,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 4657,
+   "ig_reels_avg_watch_time": 4630,
    "permalink": "https://www.instagram.com/reel/DhD74m9y36W/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 123
+   "adj": 124
   },
   {
    "chapter": 42,
@@ -1474,8 +1474,8 @@
   "posted": 53,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 10803,
-  "views_sum": 13788,
+  "reach_sum": 10810,
+  "views_sum": 13793,
   "shares_sum": 199,
   "saves_sum": 30,
   "likes_sum": 661
@@ -2313,7 +2313,7 @@
    "shares": 0,
    "total_interactions": 8,
    "ig_reels_avg_watch_time": 6182,
-   "final": false
+   "final": true
   },
   "17958712527338235": {
    "timestamp": "2026-12-09T18:38:23+0000",
@@ -2442,12 +2442,12 @@
    "likes": 11,
    "comments": 0,
    "type": "REELS",
-   "reach": 128,
-   "views": 158,
+   "reach": 129,
+   "views": 159,
    "saved": 0,
    "shares": 0,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 4657,
+   "ig_reels_avg_watch_time": 4630,
    "final": false
   },
   "18182275564445298": {
@@ -2457,7 +2457,7 @@
    "likes": 5,
    "comments": 0,
    "type": "REELS",
-   "reach": 74,
+   "reach": 75,
    "views": 97,
    "saved": 0,
    "shares": 12,
@@ -2472,12 +2472,12 @@
    "likes": 8,
    "comments": 0,
    "type": "REELS",
-   "reach": 62,
-   "views": 95,
+   "reach": 63,
+   "views": 97,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 49887,
+   "ig_reels_avg_watch_time": 49126,
    "final": false
   },
   "18114086093221399": {
@@ -2487,7 +2487,7 @@
    "likes": 32,
    "comments": 4,
    "type": "REELS",
-   "reach": 665,
+   "reach": 667,
    "views": 801,
    "saved": 2,
    "shares": 4,
@@ -2502,12 +2502,12 @@
    "likes": 10,
    "comments": 0,
    "type": "REELS",
-   "reach": 135,
-   "views": 193,
+   "reach": 137,
+   "views": 195,
    "saved": 0,
    "shares": 1,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 6067,
+   "ig_reels_avg_watch_time": 6169,
    "final": false
   }
  },
@@ -2662,7 +2662,7 @@
  "api_errors": [
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-22T11:35+00:00",
+ "refreshed": "2026-12-22T15:00+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2672,7 +2672,7 @@
   {
    "style": "כלי קשת",
    "n": 4,
-   "avg_reach": 245
+   "avg_reach": 246
   }
  ],
  "fair_count": 27,
@@ -3672,8 +3672,8 @@
  "hook": {
   "0": {
    "n": 11,
-   "watch": 0.251,
-   "avg_reach": 103
+   "watch": 0.249,
+   "avg_reach": 104
   },
   "1": {
    "n": 24,
