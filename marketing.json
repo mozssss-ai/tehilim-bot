@@ -23,17 +23,17 @@
   "2": {
    "n": 6,
    "n_ready": 6,
-   "reach": 859,
+   "reach": 861,
    "joins": 0,
    "shares": 15,
    "join_rate": 0.0,
-   "score": 0.0175,
+   "score": 0.0174,
    "text": "מאות אנשים כבר אומרים איתנו פרק בכל יום בוואטסאפ 🙏\nרוצים להצטרף? כתבו \"תהילים\" בתגובה"
   },
   "3": {
    "n": 5,
    "n_ready": 5,
-   "reach": 1490,
+   "reach": 1491,
    "joins": 0,
    "shares": 3,
    "join_rate": 0.0,
@@ -239,19 +239,19 @@
    "secs": 30.0,
    "dedication": "לרפואת איתן בן הודיה",
    "extras": [],
-   "reach": 130,
-   "views": 166,
+   "reach": 132,
+   "views": 168,
    "likes": 8,
    "comments": 0,
    "saved": 1,
    "shares": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 8461,
+   "ig_reels_avg_watch_time": 8351,
    "permalink": "https://www.instagram.com/reel/DhQtgC-oty0/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 130
+   "adj": 132
   },
   {
    "chapter": 47,
@@ -268,7 +268,7 @@
    "secs": 30.0,
    "dedication": "לעילוי נשמת משה בן אברהם",
    "extras": [],
-   "reach": 139,
+   "reach": 140,
    "views": 198,
    "likes": 10,
    "comments": 0,
@@ -280,7 +280,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 139
+   "adj": 140
   },
   {
    "chapter": 46,
@@ -333,7 +333,7 @@
    "dedication": null,
    "extras": [],
    "reach": 65,
-   "views": 101,
+   "views": 102,
    "likes": 8,
    "comments": 0,
    "saved": 0,
@@ -1468,8 +1468,8 @@
   "posted": 54,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 10949,
-  "views_sum": 13981,
+  "reach_sum": 10952,
+  "views_sum": 13984,
   "shares_sum": 199,
   "saves_sum": 31,
   "likes_sum": 669
@@ -2467,7 +2467,7 @@
    "comments": 0,
    "type": "REELS",
    "reach": 65,
-   "views": 101,
+   "views": 102,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
@@ -2496,7 +2496,7 @@
    "likes": 10,
    "comments": 0,
    "type": "REELS",
-   "reach": 139,
+   "reach": 140,
    "views": 198,
    "saved": 0,
    "shares": 1,
@@ -2511,12 +2511,12 @@
    "likes": 8,
    "comments": 0,
    "type": "REELS",
-   "reach": 130,
-   "views": 166,
+   "reach": 132,
+   "views": 168,
    "saved": 1,
    "shares": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 8461,
+   "ig_reels_avg_watch_time": 8351,
    "final": false
   }
  },
@@ -2613,7 +2613,6 @@
   }
  },
  "daily_new_followers": {
-  "2026-11-24": 0,
   "2026-11-25": 2,
   "2026-11-26": 1,
   "2026-11-27": 1,
@@ -2641,7 +2640,8 @@
   "2026-12-19": 0,
   "2026-12-20": 3,
   "2026-12-21": 2,
-  "2026-12-22": 0
+  "2026-12-22": 0,
+  "2026-12-23": 0
  },
  "recent_comments": [
   {
@@ -2672,12 +2672,12 @@
  "api_errors": [
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-23T07:52+00:00",
+ "refreshed": "2026-12-23T11:35+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
    "n": 24,
-   "avg_reach": 293
+   "avg_reach": 294
   },
   {
    "style": "כלי קשת",
@@ -3412,12 +3412,13 @@
   "17901518238420969": {
    "timestamp": "2026-12-22T18:38:30+0000",
    "type": "פרק מ\"ח",
-   "reach": 13,
+   "reach": 18,
    "replies": 0,
-   "views": 20,
+   "views": 25,
    "shares": 0,
    "total_interactions": 1,
-   "nav_tap_forward": 16
+   "nav_tap_forward": 17,
+   "nav_tap_exit": 3
   }
  },
  "follow_log": {
