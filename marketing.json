@@ -3,7 +3,7 @@
   "0": {
    "n": 13,
    "n_ready": 13,
-   "reach": 3257,
+   "reach": 3260,
    "joins": 0,
    "shares": 35,
    "join_rate": 0.0,
@@ -78,7 +78,7 @@
    "level": "info",
    "title": "צמיחה בעוקבים",
    "text": "מעקב שבועי אחרי מספר העוקבים.",
-   "evidence": "לפני שבוע 700 → היום 705 (+5)"
+   "evidence": "לפני שבוע 700 → היום 706 (+6)"
   },
   {
    "id": "dedications",
@@ -195,7 +195,7 @@
   {
    "track": "r41_schubert_piano_sonata_no_16_in_a_minor_d",
    "n": 1,
-   "avg_reach": 631
+   "avg_reach": 629
   },
   {
    "track": "r29_robert_schumann_scenes_from_childhood_op",
@@ -332,14 +332,14 @@
    "secs": 36.28,
    "dedication": null,
    "extras": [],
-   "reach": 65,
+   "reach": 66,
    "views": 102,
    "likes": 8,
    "comments": 0,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 46987,
+   "ig_reels_avg_watch_time": 46304,
    "permalink": "https://www.instagram.com/reel/DhIv912Baob/",
    "follows": null,
    "profile_visits": null,
@@ -361,19 +361,19 @@
    "secs": 45.019999999999996,
    "dedication": null,
    "extras": [],
-   "reach": 77,
-   "views": 103,
+   "reach": 78,
+   "views": 105,
    "likes": 5,
    "comments": 0,
    "saved": 0,
    "shares": 12,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 5142,
+   "ig_reels_avg_watch_time": 5113,
    "permalink": "https://www.instagram.com/reel/DhFqO1yMAjB/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 74
+   "adj": 75
   },
   {
    "chapter": 43,
@@ -425,14 +425,14 @@
     ]
    ],
    "extras_at": "2026-12-16T20:34+02:00",
-   "reach": 159,
-   "views": 216,
+   "reach": 160,
+   "views": 218,
    "likes": 14,
    "comments": 0,
    "saved": 0,
    "shares": 7,
    "total_interactions": 24,
-   "ig_reels_avg_watch_time": 7636,
+   "ig_reels_avg_watch_time": 7603,
    "permalink": "https://www.instagram.com/reel/DhAgijllH2Y/",
    "follows": null,
    "profile_visits": null,
@@ -466,7 +466,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 156
+   "adj": 155
   },
   {
    "chapter": 40,
@@ -495,7 +495,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 631
+   "adj": 629
   },
   {
    "chapter": 39,
@@ -1468,8 +1468,8 @@
   "posted": 54,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 10952,
-  "views_sum": 13984,
+  "reach_sum": 10955,
+  "views_sum": 13988,
   "shares_sum": 199,
   "saves_sum": 31,
   "likes_sum": 669
@@ -2421,12 +2421,12 @@
    "likes": 14,
    "comments": 0,
    "type": "REELS",
-   "reach": 159,
-   "views": 216,
+   "reach": 160,
+   "views": 218,
    "saved": 0,
    "shares": 7,
    "total_interactions": 24,
-   "ig_reels_avg_watch_time": 7636,
+   "ig_reels_avg_watch_time": 7603,
    "final": false
   },
   "17921575041488697": {
@@ -2451,12 +2451,12 @@
    "likes": 5,
    "comments": 0,
    "type": "REELS",
-   "reach": 77,
-   "views": 103,
+   "reach": 78,
+   "views": 105,
    "saved": 0,
    "shares": 12,
    "total_interactions": 17,
-   "ig_reels_avg_watch_time": 5142,
+   "ig_reels_avg_watch_time": 5113,
    "final": false
   },
   "18590383120076155": {
@@ -2466,12 +2466,12 @@
    "likes": 8,
    "comments": 0,
    "type": "REELS",
-   "reach": 65,
+   "reach": 66,
    "views": 102,
    "saved": 0,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 46987,
+   "ig_reels_avg_watch_time": 46304,
    "final": false
   },
   "18114086093221399": {
@@ -2561,10 +2561,10 @@
   "2026-12-20": 702,
   "2026-12-21": 703,
   "2026-12-22": 705,
-  "2026-12-23": 705
+  "2026-12-23": 706
  },
  "account": {
-  "followers": 705,
+  "followers": 706,
   "following": 120,
   "media_count": 70,
   "username": "tehilim_kol_yom",
@@ -2672,12 +2672,12 @@
  "api_errors": [
   "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
  ],
- "refreshed": "2026-12-23T11:35+00:00",
+ "refreshed": "2026-12-23T15:47+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
    "n": 24,
-   "avg_reach": 294
+   "avg_reach": 293
   },
   {
    "style": "כלי קשת",
@@ -3412,13 +3412,14 @@
   "17901518238420969": {
    "timestamp": "2026-12-22T18:38:30+0000",
    "type": "פרק מ\"ח",
-   "reach": 18,
+   "reach": 22,
    "replies": 0,
-   "views": 25,
+   "views": 29,
    "shares": 0,
    "total_interactions": 1,
-   "nav_tap_forward": 17,
-   "nav_tap_exit": 3
+   "nav_tap_forward": 19,
+   "nav_tap_exit": 4,
+   "nav_swipe_forward": 1
   }
  },
  "follow_log": {
@@ -3693,7 +3694,7 @@
  "hook": {
   "0": {
    "n": 11,
-   "watch": 0.244,
+   "watch": 0.242,
    "avg_reach": 106
   },
   "1": {
