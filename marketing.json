@@ -1,9 +1,9 @@
 {
  "cta": {
   "0": {
-   "n": 14,
+   "n": 15,
    "n_ready": 14,
-   "reach": 3419,
+   "reach": 3421,
    "joins": 0,
    "shares": 36,
    "join_rate": 0.0,
@@ -71,14 +71,14 @@
    "level": "mid",
    "title": "סגנון \"פסנתר\" מוביל",
    "text": "הבוט כבר בוחר ממנו ברוב הפרקים. אם תרצה, אכין עוד מנגינות בסגנון הזה (רק באישורך) כדי לגוון בלי לאבד את מה שעובד.",
-   "evidence": "פסנתר: 295 (24) · כלי קשת: 236 (5)"
+   "evidence": "פסנתר: 293 (24) · כלי קשת: 233 (5)"
   },
   {
    "id": "watch-ok",
    "level": "info",
    "title": "צופים בחלק גדול מהריל",
    "text": "אורך הריילס מתאים לקהל.",
-   "evidence": "זמן צפייה ממוצע 7.5 שנ' מתוך 34 שנ' (22%)"
+   "evidence": "זמן צפייה ממוצע 6.8 שנ' מתוך 34 שנ' (20%)"
   },
   {
    "id": "followers-trend",
@@ -120,13 +120,13 @@
   },
   {
    "title": "האם ריילס קצרים נצפים עד הסוף יותר",
-   "status": "validated",
-   "text": "בממוצע צופים ב-22% מהריל. ריילס קצרים (עד 45 שנ'): 23%, ארוכים: 18%."
+   "status": "testing",
+   "text": "בממוצע צופים ב-20% מהריל. ריילס קצרים (עד 45 שנ'): 20%, ארוכים: 18%."
   },
   {
    "title": "איזה פתיח מחזיק צופים יותר זמן",
-   "status": "rejected",
-   "text": "פתיחה מיידית בפרק: צופים ב-25% מהריל, מול 24% בפתיח הלוגו. אין עדיין הבדל ברור – ממשיכים לבדוק."
+   "status": "validated",
+   "text": "פתיחה מיידית בפרק: צופים ב-25% מהריל, מול 14% בפתיח הלוגו. הבוט משתמש בו ברוב הימים וממשיך לבדוק."
   },
   {
    "title": "איזה סגנון מוזיקה עובד הכי טוב",
@@ -157,7 +157,7 @@
    "kind": "weekday",
    "slot": "14:30",
    "n": 1,
-   "avg_reach": 144
+   "avg_reach": 143
   },
   {
    "kind": "weekday",
@@ -175,7 +175,7 @@
    "kind": "weekday",
    "slot": "21:30",
    "n": 1,
-   "avg_reach": 127
+   "avg_reach": 126
   }
  ],
  "music_rows": [
@@ -192,7 +192,7 @@
   {
    "track": "r47_camille_saint_saens_suite_algerienne_iii",
    "n": 1,
-   "avg_reach": 654
+   "avg_reach": 649
   },
   {
    "track": "r30_robert_schumann_scenes_from_childhood_op",
@@ -200,19 +200,19 @@
    "avg_reach": 640
   },
   {
-   "track": "r41_schubert_piano_sonata_no_16_in_a_minor_d",
-   "n": 1,
-   "avg_reach": 625
-  },
-  {
    "track": "r29_robert_schumann_scenes_from_childhood_op",
    "n": 2,
    "avg_reach": 618
   },
   {
+   "track": "r41_schubert_piano_sonata_no_16_in_a_minor_d",
+   "n": 1,
+   "avg_reach": 617
+  },
+  {
    "track": "r40_schubert_piano_sonata_no_14_in_a_minor_d",
    "n": 2,
-   "avg_reach": 169
+   "avg_reach": 168
   },
   {
    "track": "r19_klaviersonate_nr_1_op_2_1_ii_adagio",
@@ -220,17 +220,45 @@
    "avg_reach": 162
   },
   {
-   "track": "r22_klaviersonate_nr_3_op_2_3_c_dur_ii_adagi",
+   "track": "r50_the_modena_chamber_orchestra_vivaldi_s_w",
    "n": 1,
-   "avg_reach": 157
+   "avg_reach": 159
   },
   {
-   "track": "r50_the_modena_chamber_orchestra_vivaldi_s_w",
+   "track": "r22_klaviersonate_nr_3_op_2_3_c_dur_ii_adagi",
    "n": 1,
    "avg_reach": 157
   }
  ],
  "reels": [
+  {
+   "chapter": 50,
+   "day": "2026-12-24",
+   "kind": "cycle",
+   "day_kind": "weekday",
+   "slot": "13:30",
+   "at": "2026-12-24T13:34+02:00",
+   "media_id": "17952782265071618",
+   "story_id": "18118195916524265",
+   "cta": 0,
+   "hook": 0,
+   "music": "r09_claude_debussy_preludes_livre_i_i_danseu",
+   "secs": 39.64,
+   "dedication": null,
+   "extras": [],
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "permalink": "https://www.instagram.com/reel/DhVG9svn14F/",
+   "follows": null,
+   "profile_visits": null,
+   "joins": 0
+  },
   {
    "chapter": 49,
    "day": "2026-12-23",
@@ -246,19 +274,19 @@
    "secs": 35.5,
    "dedication": null,
    "extras": [],
-   "reach": 156,
-   "views": 188,
+   "reach": 158,
+   "views": 194,
    "likes": 7,
    "comments": 0,
    "saved": 1,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 8249,
+   "ig_reels_avg_watch_time": 8206,
    "permalink": "https://www.instagram.com/reel/DhTSQGlBfUa/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 157
+   "adj": 159
   },
   {
    "chapter": 48,
@@ -340,18 +368,18 @@
    ],
    "extras_at": "2026-12-20T16:31+02:00",
    "reach": 669,
-   "views": 808,
+   "views": 809,
    "likes": 32,
    "comments": 4,
    "saved": 2,
    "shares": 4,
    "total_interactions": 43,
-   "ig_reels_avg_watch_time": 8391,
+   "ig_reels_avg_watch_time": 8423,
    "permalink": "https://www.instagram.com/reel/DhKzqgDPsZz/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 654
+   "adj": 649
   },
   {
    "chapter": 45,
@@ -380,7 +408,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 63
+   "adj": 62
   },
   {
    "chapter": 44,
@@ -409,7 +437,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 74
+   "adj": 73
   },
   {
    "chapter": 43,
@@ -438,7 +466,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 127
+   "adj": 126
   },
   {
    "chapter": 42,
@@ -473,7 +501,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 151
+   "adj": 150
   },
   {
    "chapter": 41,
@@ -502,7 +530,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 154
+   "adj": 152
   },
   {
    "chapter": 40,
@@ -531,7 +559,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 625
+   "adj": 617
   },
   {
    "chapter": 39,
@@ -566,7 +594,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 1,
-   "adj": 162
+   "adj": 161
   },
   {
    "chapter": 38,
@@ -595,7 +623,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 144
+   "adj": 143
   },
   {
    "chapter": 37,
@@ -624,7 +652,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 135
+   "adj": 134
   },
   {
    "chapter": 36,
@@ -653,7 +681,7 @@
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 144
+   "adj": 143
   },
   {
    "chapter": 35,
@@ -1442,42 +1470,14 @@
    "profile_visits": null,
    "joins": 0,
    "adj": 68
-  },
-  {
-   "chapter": 10,
-   "day": "2026-11-14",
-   "kind": "cycle",
-   "day_kind": "holy",
-   "slot": null,
-   "at": "2026-11-17T13:48+02:00",
-   "media_id": "18110268149457696",
-   "story_id": "17911598889579248",
-   "cta": 0,
-   "music": "r11_claude_debussy_preludes_livre_i_viii_la_",
-   "secs": 35.79,
-   "dedication": null,
-   "extras": [],
-   "reach": 36,
-   "views": 66,
-   "likes": 5,
-   "comments": 0,
-   "saved": 0,
-   "shares": 12,
-   "total_interactions": 17,
-   "ig_reels_avg_watch_time": 6043,
-   "permalink": "https://www.instagram.com/reel/Df13GYFio0i/",
-   "follows": null,
-   "profile_visits": null,
-   "joins": 0,
-   "adj": 40
   }
  ],
  "totals": {
-  "posted": 55,
+  "posted": 56,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 11115,
-  "views_sum": 14186,
+  "reach_sum": 11117,
+  "views_sum": 14193,
   "shares_sum": 200,
   "saves_sum": 32,
   "likes_sum": 676
@@ -2490,11 +2490,11 @@
    "comments": 4,
    "type": "REELS",
    "reach": 669,
-   "views": 808,
+   "views": 809,
    "saved": 2,
    "shares": 4,
    "total_interactions": 43,
-   "ig_reels_avg_watch_time": 8391,
+   "ig_reels_avg_watch_time": 8423,
    "final": false
   },
   "18118266812233713": {
@@ -2534,12 +2534,27 @@
    "likes": 7,
    "comments": 0,
    "type": "REELS",
-   "reach": 156,
-   "views": 188,
+   "reach": 158,
+   "views": 194,
    "saved": 1,
    "shares": 1,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 8249,
+   "ig_reels_avg_watch_time": 8206,
+   "final": false
+  },
+  "17952782265071618": {
+   "timestamp": "2026-12-24T11:37:02+0000",
+   "permalink": "https://www.instagram.com/reel/DhVG9svn14F/",
+   "caption": "פרק נ' | י\"ד טבת תשפ\"ז 📖",
+   "likes": 0,
+   "comments": 0,
+   "type": "REELS",
+   "reach": 0,
+   "views": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
    "final": false
   }
  },
@@ -2590,7 +2605,7 @@
  "account": {
   "followers": 708,
   "following": 120,
-  "media_count": 71,
+  "media_count": 72,
   "username": "tehilim_kol_yom",
   "website": "https://chat.whatsapp.com/Eh40Iv0LO9r9ZjLUgxeHQn",
   "day": {
@@ -2694,9 +2709,11 @@
   }
  ],
  "api_errors": [
-  "token: Instagram API 400: {\"error\":{\"message\":\"(#100) You must provide an app access token, or a user access token that is an owner or developer of the app\",\"type\":\"OA"
+  "story 18118195916524265: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGoA9pe8mynhqhn",
+  "story 18118195916524265 basic: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5lq25wQqwtxgDp",
+  "story 18118195916524265 nav: Instagram API 400: {\"error\":{\"message\":\"(#10) Not enough viewers for the media to show insights\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqshI4iV7q4J9U3"
  ],
- "refreshed": "2026-12-24T08:50+00:00",
+ "refreshed": "2026-12-24T11:40+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -2706,18 +2723,12 @@
   {
    "style": "כלי קשת",
    "n": 5,
-   "avg_reach": 233
+   "avg_reach": 231
   }
  ],
  "fair_count": 29,
  "no_media_follows": true,
  "story_cache": {
-  "17911313301666487": {
-   "timestamp": "2026-11-16T11:35:41+0000",
-   "type": "פרק ט'",
-   "reach": 52,
-   "replies": 0
-  },
   "17911598889579248": {
    "timestamp": "2026-11-17T11:50:24+0000",
    "type": "פרק י'",
@@ -3442,14 +3453,19 @@
   "18088644380738434": {
    "timestamp": "2026-12-23T18:38:07+0000",
    "type": "פרק מ\"ט",
-   "reach": 14,
+   "reach": 18,
    "replies": 0,
-   "views": 15,
+   "views": 20,
    "shares": 0,
-   "total_interactions": 0,
-   "nav_swipe_forward": 2,
-   "nav_tap_forward": 9,
-   "nav_tap_exit": 3
+   "total_interactions": 1,
+   "nav_swipe_forward": 4,
+   "nav_tap_forward": 10,
+   "nav_tap_exit": 4,
+   "nav_tap_back": 1
+  },
+  "18118195916524265": {
+   "timestamp": "2026-12-24T11:38:43+0000",
+   "type": "פרק נ'"
   }
  },
  "follow_log": {
@@ -3729,8 +3745,8 @@
  },
  "hook": {
   "0": {
-   "n": 11,
-   "watch": 0.242,
+   "n": 10,
+   "watch": 0.138,
    "avg_reach": 105
   },
   "1": {
