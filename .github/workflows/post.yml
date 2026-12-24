@@ -66,6 +66,7 @@ jobs:
         continue-on-error: true
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_APP_TOKEN: ${{ secrets.IG_APP_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
           export RECENT_RUNS=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow post.yml --created ">$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)" --json conclusion --limit 100 2>/dev/null || echo "[]")

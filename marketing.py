@@ -149,9 +149,19 @@ def collect(api, m):
     for k in sorted(sc, key=lambda k: sc[k]["timestamp"])[:-60]:
         sc.pop(k)
     # תוקף מפתח הגישה
-    dbg = api.safe("token", "debug_token", input_token=api.token)
-    if dbg and dbg.get("data"):
-        m["token_expires"] = dbg["data"].get("expires_at", 0)
+    # debug_token דורש מפתח אפליקציה (app_id|app_secret) – מפתח משתמש מערכת לא יכול לבדוק את עצמו.
+    # אם הוגדר IG_APP_TOKEN משתמשים בו; אחרת לא בודקים (בלי שגיאה חוזרת), והדשבורד מציין שהתוקף לא ידוע.
+    app_token = os.environ.get("IG_APP_TOKEN", "").strip()
+    if app_token:
+        try:
+            dbg = bot.ig_request("GET", f"{bot.FB_GRAPH}/debug_token",
+                                 params={"input_token": api.token, "access_token": app_token})
+            if dbg.get("data"):
+                m["token_expires"] = dbg["data"].get("expires_at", 0)
+        except Exception as e:
+            api.errors.append(f"token: {str(e)[:160]}")
+    else:
+        m.pop("token_expires", None)
 
     recent_comments = []
     for x in media[:6]:
@@ -202,6 +212,15 @@ def collect(api, m):
 
 # ------------------------------------------------------------------ insights
 REC_FILE = ROOT / "rec_status.json"
+
+
+def watch_ratio(r):
+    """כמה מהריל צופים (זמן צפייה ממוצע / אורך הריל). ערך מעל 100% (למשל ריל עם מעט צופים שחזרו עליו בלופ)
+    הוא נתון חריג – לא נכנס להשוואות, כדי שריל אחד לא יהפוך תוצאה של ניסוי."""
+    if not r.get("secs") or not r.get("ig_reels_avg_watch_time"):
+        return None
+    x = r["ig_reels_avg_watch_time"] / 1000 / r["secs"]
+    return x if 0 < x <= 1 else None
 
 
 def pct(a, b):
@@ -311,7 +330,7 @@ def insights(m, reels, ready, replied):
             add("saves-high", "info", "אנשים שומרים את הפרקים", "סימן שהתוכן חשוב להם וחוזרים אליו – טוב לאלגוריתם.", ev)
 
     # 4. כמה מהריל רואים
-    watch = [(r["secs"], r["ig_reels_avg_watch_time"] / 1000) for r in ready if r.get("secs") and r.get("ig_reels_avg_watch_time")]
+    watch = [(r["secs"], r["ig_reels_avg_watch_time"] / 1000) for r in ready if watch_ratio(r)]
     if len(watch) >= 4:
         comp = statistics.mean(w / s for s, w in watch)
         ev = f"זמן צפייה ממוצע {statistics.mean(w for _, w in watch):.1f} שנ' מתוך {statistics.mean(s for s, _ in watch):.0f} שנ' ({pct(comp, 1)}%)"
@@ -440,8 +459,7 @@ def analyse(m, state, replied):
                              f"({', '.join(chr(65 + int(k)) + ':' + str(v['n_ready']) for k, v in cta.items())})."})
 
     # 3. אורך הריל – כמה מהריל אנשים רואים
-    watch = [(r["secs"], r["ig_reels_avg_watch_time"] / 1000) for r in ready
-             if r.get("secs") and r.get("ig_reels_avg_watch_time")]
+    watch = [(r["secs"], r["ig_reels_avg_watch_time"] / 1000) for r in ready if watch_ratio(r)]
     if len(watch) >= 4:
         short = [w / s for s, w in watch if s <= 45]
         long_ = [w / s for s, w in watch if s > 45]
@@ -460,8 +478,7 @@ def analyse(m, state, replied):
     # 3ב. פתיח (A/B): לוגו מול פתיחה מיידית בפרק – כמה אחוז מהריל אנשים רואים
     hk = {}
     for i in (0, 1):
-        ws = [r["ig_reels_avg_watch_time"] / 1000 / r["secs"] for r in recent_ready
-              if r.get("hook") == i and r.get("secs") and r.get("ig_reels_avg_watch_time")]
+        ws = [watch_ratio(r) for r in recent_ready if r.get("hook") == i and watch_ratio(r)]
         rs = [r["adj"] for r in recent_ready if r.get("hook") == i]
         hk[str(i)] = {"n": len(ws), "watch": round(statistics.mean(ws), 3) if ws else 0,
                       "avg_reach": round(statistics.mean(rs)) if rs else 0}
@@ -642,6 +659,8 @@ def health(m, state, now):
             h["issues"].append(f"מפתח הגישה לאינסטגרם פג בעוד {days} ימים")
     elif exp == 0:
         h["token_days"] = None  # לא פג
+    else:
+        h["token_days"] = "unknown"  # הדשבורד מציג "תוקף לא ידוע" (בלי להדליק תקלה)
     errs = m.get("api_errors") or []
     if any("comments" in e or "media" == e.split(":")[0] for e in errs):
         h["issues"].append("חלק מהנתונים מאינסטגרם לא נקראו בהרצה האחרונה")

@@ -171,7 +171,7 @@ ${D.next_post ? `<div class="card next"><div class="nl">הפרק הבא${D.next_
 <div class="card health ${H.ok===false||(H.issues||[]).length?'bad':'good'}">
   <b>${H.ok===false||(H.issues||[]).length ? '⚠️ יש משהו לבדוק' : '✅ הבוט תקין'}</b>
   ${(H.issues||[]).map(i => `<div>${esc(i)}</div>`).join('')}
-  <div class="sub">הרצה אחרונה: ${H.run?ago(H.run):'–'}${H.last_post?` · פרק אחרון שעלה: ${esc(H.last_post.chapter)} (${ago(H.last_post.at)})`:''}${H.token_days===null?' · מפתח אינסטגרם: בתוקף ללא הגבלה':H.token_days!=null?` · מפתח אינסטגרם: בתוקף עוד ${H.token_days} ימים`:''}</div>
+  <div class="sub">הרצה אחרונה: ${H.run?ago(H.run):'–'}${H.last_post?` · פרק אחרון שעלה: ${esc(H.last_post.chapter)} (${ago(H.last_post.at)})`:''}${H.token_days==='unknown'?' · מפתח אינסטגרם: תוקף לא ידוע':H.token_days===null?' · מפתח אינסטגרם: בתוקף ללא הגבלה':H.token_days!=null?` · מפתח אינסטגרם: בתוקף עוד ${H.token_days} ימים`:''}</div>
 </div>
 <div class="tiles">
   <div class="tile"><div class="v">${fmt(WA.length?WA.at(-1).n:null)}</div><div class="l">חברים בקבוצת הוואטסאפ</div>
