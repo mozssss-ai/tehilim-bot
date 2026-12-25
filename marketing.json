@@ -2728,7 +2728,7 @@
   }
  ],
  "api_errors": [],
- "refreshed": "2026-12-25T16:34+00:00",
+ "refreshed": "2026-12-25T21:37+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -3480,13 +3480,14 @@
   "18145417048654182": {
    "timestamp": "2026-12-25T09:03:07+0000",
    "type": "פרק נ\"א",
-   "reach": 14,
+   "reach": 15,
    "replies": 0,
    "views": 20,
    "shares": 0,
    "total_interactions": 0,
    "nav_tap_exit": 2,
-   "nav_tap_forward": 14
+   "nav_tap_forward": 14,
+   "nav_swipe_forward": 1
   }
  },
  "follow_log": {
