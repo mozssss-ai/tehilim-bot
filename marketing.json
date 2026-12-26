@@ -3,7 +3,7 @@
   "0": {
    "n": 16,
    "n_ready": 16,
-   "reach": 3681,
+   "reach": 3682,
    "joins": 0,
    "shares": 36,
    "join_rate": 0.0,
@@ -132,7 +132,7 @@
    "kind": "erev",
    "slot": "11:00",
    "n": 1,
-   "avg_reach": 125
+   "avg_reach": 126
   },
   {
    "kind": "erev",
@@ -245,19 +245,19 @@
    "secs": 36.59,
    "dedication": null,
    "extras": [],
-   "reach": 119,
-   "views": 142,
+   "reach": 120,
+   "views": 144,
    "likes": 10,
    "comments": 0,
    "saved": 0,
    "shares": 0,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 7167,
+   "ig_reels_avg_watch_time": 7120,
    "permalink": "https://www.instagram.com/reel/DhXaDlfAyoF/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 125
+   "adj": 126
   },
   {
    "chapter": 50,
@@ -1477,8 +1477,8 @@
   "posted": 57,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 11384,
-  "views_sum": 14519,
+  "reach_sum": 11385,
+  "views_sum": 14521,
   "shares_sum": 200,
   "saves_sum": 33,
   "likes_sum": 699
@@ -2565,12 +2565,12 @@
    "likes": 10,
    "comments": 0,
    "type": "REELS",
-   "reach": 119,
-   "views": 142,
+   "reach": 120,
+   "views": 144,
    "saved": 0,
    "shares": 0,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 7167,
+   "ig_reels_avg_watch_time": 7120,
    "final": false
   }
  },
@@ -2727,7 +2727,7 @@
   }
  ],
  "api_errors": [],
- "refreshed": "2026-12-26T08:38+00:00",
+ "refreshed": "2026-12-26T15:19+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
