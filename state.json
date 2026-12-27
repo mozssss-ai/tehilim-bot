@@ -1004,7 +1004,13 @@
       "music": "r54_romance_anonimo_jeux_interdits",
       "secs": 30.0,
       "dedication": null,
-      "extras": []
+      "extras": [
+        [
+          "invite_story",
+          "18121990862025189"
+        ]
+      ],
+      "extras_at": "2026-12-27T23:27+02:00"
     }
   ]
 }
