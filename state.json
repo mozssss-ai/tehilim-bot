@@ -989,6 +989,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 53,
+      "day": "2026-12-27",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-27T13:34+02:00",
+      "media_id": "17878914270680687",
+      "story_id": "18099079970194470",
+      "cta": 0,
+      "hook": 0,
+      "music": "r54_romance_anonimo_jeux_interdits",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
