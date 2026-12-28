@@ -1011,6 +1011,22 @@
         ]
       ],
       "extras_at": "2026-12-27T23:27+02:00"
+    },
+    {
+      "chapter": 54,
+      "day": "2026-12-28",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-28T13:34+02:00",
+      "media_id": "18119961512140953",
+      "story_id": "18123549839581168",
+      "cta": 0,
+      "hook": 0,
+      "music": "r01_a_tale_of_distant_lands",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
