@@ -1027,6 +1027,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 55,
+      "day": "2026-12-29",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "13:30",
+      "at": "2026-12-29T13:34+02:00",
+      "media_id": "18421942024090205",
+      "story_id": "18186933028437537",
+      "cta": 0,
+      "hook": 1,
+      "music": "r02_bach_siloti_prelude_in_b_minor_j_s_bach_",
+      "secs": 42.75,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
