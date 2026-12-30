@@ -1043,6 +1043,22 @@
       "secs": 42.75,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 56,
+      "day": "2026-12-30",
+      "kind": "cycle",
+      "day_kind": "weekday",
+      "slot": "14:30",
+      "at": "2026-12-30T18:35+02:00",
+      "media_id": "18122061623328169",
+      "story_id": "18149191072593524",
+      "cta": 0,
+      "hook": 1,
+      "music": "r03_berceuse_by_gabriel_faure_op56_no1",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
