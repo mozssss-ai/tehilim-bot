@@ -1075,6 +1075,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 58,
+      "day": "2027-01-01",
+      "kind": "cycle",
+      "day_kind": "erev",
+      "slot": "12:00",
+      "at": "2027-01-01T13:34+02:00",
+      "media_id": "18158698759545097",
+      "story_id": "18136647829900716",
+      "cta": 0,
+      "hook": 1,
+      "music": "r05_chopin_nocturne_no_4_in_f_major_op_15_no",
+      "secs": 30.0,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
