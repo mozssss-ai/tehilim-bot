@@ -3,7 +3,7 @@
   "0": {
    "n": 23,
    "n_ready": 23,
-   "reach": 4524,
+   "reach": 4525,
    "joins": 0,
    "shares": 120,
    "join_rate": 0.0,
@@ -211,7 +211,7 @@
   {
    "track": "r02_bach_siloti_prelude_in_b_minor_j_s_bach_",
    "n": 1,
-   "avg_reach": 207
+   "avg_reach": 208
   },
   {
    "track": "r50_the_modena_chamber_orchestra_vivaldi_s_w",
@@ -332,19 +332,19 @@
    "secs": 42.75,
    "dedication": null,
    "extras": [],
-   "reach": 197,
-   "views": 221,
+   "reach": 198,
+   "views": 222,
    "likes": 13,
    "comments": 0,
    "saved": 1,
    "shares": 23,
    "total_interactions": 37,
-   "ig_reels_avg_watch_time": 7972,
+   "ig_reels_avg_watch_time": 7937,
    "permalink": "https://www.instagram.com/reel/Dhh-2kslTtr/",
    "follows": null,
    "profile_visits": null,
    "joins": 0,
-   "adj": 207
+   "adj": 208
   },
   {
    "chapter": 54,
@@ -1473,8 +1473,8 @@
   "posted": 64,
   "tehilim_comments": 3,
   "dms_sent": 3,
-  "reach_sum": 12236,
-  "views_sum": 15601,
+  "reach_sum": 12237,
+  "views_sum": 15602,
   "shares_sum": 284,
   "saves_sum": 36,
   "likes_sum": 762
@@ -2621,12 +2621,12 @@
    "likes": 13,
    "comments": 0,
    "type": "REELS",
-   "reach": 197,
-   "views": 221,
+   "reach": 198,
+   "views": 222,
    "saved": 1,
    "shares": 23,
    "total_interactions": 37,
-   "ig_reels_avg_watch_time": 7972,
+   "ig_reels_avg_watch_time": 7937,
    "final": false
   },
   "18122061623328169": {
@@ -2793,7 +2793,6 @@
   }
  },
  "daily_new_followers": {
-  "2026-12-04": 2,
   "2026-12-05": 0,
   "2026-12-06": 6,
   "2026-12-07": 0,
@@ -2821,7 +2820,8 @@
   "2026-12-29": 1,
   "2026-12-30": 2,
   "2026-12-31": 2,
-  "2027-01-01": 0
+  "2027-01-01": 0,
+  "2027-01-02": 0
  },
  "recent_comments": [
   {
@@ -2850,7 +2850,7 @@
   }
  ],
  "api_errors": [],
- "refreshed": "2027-01-02T02:56+00:00",
+ "refreshed": "2027-01-02T10:19+00:00",
  "style_rows": [
   {
    "style": "פסנתר",
@@ -3607,14 +3607,14 @@
   "18136647829900716": {
    "timestamp": "2027-01-01T11:39:16+0000",
    "type": "פרק נ\"ח",
-   "reach": 20,
+   "reach": 21,
    "replies": 0,
    "views": 24,
    "shares": 12,
    "total_interactions": 12,
    "nav_tap_forward": 13,
    "nav_tap_exit": 5,
-   "nav_swipe_forward": 5
+   "nav_swipe_forward": 6
   }
  },
  "follow_log": {
@@ -3955,7 +3955,7 @@
   "1": {
    "n": 31,
    "watch": 0.246,
-   "avg_reach": 281
+   "avg_reach": 282
   }
  },
  "hook_best": 1
