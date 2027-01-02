@@ -1091,6 +1091,22 @@
       "secs": 30.0,
       "dedication": null,
       "extras": []
+    },
+    {
+      "chapter": 59,
+      "day": "2027-01-02",
+      "kind": "cycle",
+      "day_kind": "holy",
+      "slot": null,
+      "at": "2027-01-02T19:06+02:00",
+      "media_id": "18152042407583252",
+      "story_id": "17953250079071698",
+      "cta": 3,
+      "hook": 1,
+      "music": "r06_chopin_prelude_op_28_n_23_giorgi_latsabi",
+      "secs": 36.31,
+      "dedication": null,
+      "extras": []
     }
   ]
 }
